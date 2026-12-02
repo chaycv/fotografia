@@ -100,3 +100,4 @@ subcarpeta y abriendo `index.html` directamente en tu computadora.
 # fotografia
 # fotografia
 # fotografia
+# fotografia
