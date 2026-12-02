@@ -98,3 +98,4 @@ subcarpeta y abriendo `index.html` directamente en tu computadora.
 - Visor de fotos: clic en una imagen; flechas ← → o deslizar en el celular; Esc o deslizar hacia abajo para cerrar.
 - Las fotos de ejemplo son de [Unsplash](https://unsplash.com) (licencia libre). Reemplázalas por tu propio trabajo antes de publicar.
 # fotografia
+# fotografia
