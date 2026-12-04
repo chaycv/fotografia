@@ -6,6 +6,12 @@
   "use strict";
 
   var SITE = window.SITE || {};
+  // Categories without photos are hidden everywhere until images are added.
+  SITE.categories = (SITE.categories || []).filter(function (c) {
+    if (!c.images || !c.images.length) return false;
+    if (!c.cover) c.cover = c.images[0];
+    return true;
+  });
   var body = document.body;
   // Relative path back to the site root ("" on index.html, "../" inside /pages)
   var ROOT = body.getAttribute("data-root") || "";
@@ -33,7 +39,7 @@
   // Links built from config.js. An empty value hides every link that uses it.
   var links = {
     email: SITE.email ? "mailto:" + SITE.email : "",
-    instagram: SITE.instagram ? "https://instagram.com/" + SITE.instagram : "",
+    instagram: SITE.instagram ? "https://www.instagram.com/" + SITE.instagram + "/" : "",
     whatsapp: SITE.whatsapp
       ? "https://wa.me/" + SITE.whatsapp + (SITE.whatsappMessage ? "?text=" + encodeURIComponent(SITE.whatsappMessage) : "")
       : "",

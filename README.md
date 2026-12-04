@@ -12,7 +12,7 @@ photographer-portfolio/
 │   ├── portfolio.html         Resumen de todas las categorías
 │   ├── portraits.html         Galería: Retratos
 │   ├── editorial.html         Galería: Editorial / Moda
-│   ├── weddings.html          Galería: Bodas
+│   ├── weddings.html          Galería: Eventos sociales (bodas, XV años, bautizos, comuniones)
 │   ├── events.html            Galería: Eventos
 │   ├── about.html             Sobre mí, servicios y proceso
 │   └── contact.html           WhatsApp, teléfono, Instagram, dirección

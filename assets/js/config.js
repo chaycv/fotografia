@@ -26,7 +26,7 @@ window.SITE = {
   /* ---------- Contacto ---------- */
   email: "",                               // ej. "hola@tudominio.com" (vacío = se oculta)
   phone: "449 137 93 29",                  // como se muestra en el sitio
-  instagram: "icv_PHOTO",                  // usuario, sin @
+  instagram: "isaiascarrerav",                  // usuario, sin @
   whatsapp: "524491379329",                // código de país + número, solo dígitos
   whatsappMessage: "Hola Isaias, me gustaría cotizar una sesión fotográfica.",
   address: "16 de Septiembre #440, Barrio El Encino",
@@ -60,44 +60,50 @@ window.SITE = {
   /* ---------- Página de inicio ---------- */
   // Imágenes grandes del inicio (cambian lentamente). Funcionan mejor horizontales.
   hero: [
-    { src: "assets/images/hero/hero-01.jpg", alt: "Retrato en blanco y negro de una pareja abrazándose junto al mar" },
-    { src: "assets/images/hero/hero-02.jpg", alt: "Dos manos que se buscan con luz cálida de atardecer" },
-    { src: "assets/images/hero/hero-03.jpg", alt: "Novia sosteniendo su ramo a contraluz" }
+    { src: "assets/images/hero/hero-01.jpg", alt: "Mujer con vestido blanco recostada entre telas y flores" }
   ],
 
   // Pequeña selección de fotos favoritas en el inicio.
   selected: [
-    { src: "assets/images/portraits/portrait-01.jpg", alt: "Retrato de una mujer frente a un muro rosa" },
-    { src: "assets/images/editorial/editorial-03.jpg", alt: "Editorial de moda frente a un muro verde con neón" },
-    { src: "assets/images/weddings/wedding-01.jpg", alt: "Novios en una playa de piedras" },
-    { src: "assets/images/portraits/portrait-05.jpg", alt: "Retrato de una mujer con chaqueta bordada" },
-    { src: "assets/images/editorial/editorial-01.jpg", alt: "Modelo con vestido blanco en unas escaleras" },
-    { src: "assets/images/portraits/portrait-10.jpg", alt: "Retrato de una mujer al atardecer" }
+    { src: "assets/images/editorial/editorial-43.jpg", alt: "Modelo con vestido plateado drapeado y abertura en la pierna" },
+    { src: "assets/images/portraits/portrait-01.jpg", alt: "Retrato de una mujer con sombrero vaquero negro y labios rojos" },
+    { src: "assets/images/editorial/editorial-53.jpg", alt: "Modelo con vestido rojo de tul mirando de lado" },
+    { src: "assets/images/editorial/editorial-35.jpg", alt: "Mujer con maquillaje azul cubriéndose con el cuello de una chaqueta de vinil" },
+    { src: "assets/images/editorial/editorial-67.jpg", alt: "Mujer con lentes oscuros de pie sobre un pedestal entre estructuras metálicas" },
+    { src: "assets/images/portraits/portrait-13.jpg", alt: "Mujer de cabello corto con maquillaje azul mirando sobre el hombro" }
   ],
 
   /* ---------- Categorías del portafolio ----------
      Cada categoría tiene su propia página en /pages/ (ej. pages/portraits.html).
      "id" debe coincidir con el atributo data-category de esa página.
-     "cover" es la imagen de portada en el inicio y en el portafolio.     */
+     "cover" es la imagen de portada en el inicio y en el portafolio.
+     Una categoría con "images: []" se oculta del sitio hasta que agregues fotos. */
   categories: [
     {
       id: "portraits",
       title: "Retratos",
       page: "pages/portraits.html",
       description: "Retratos personales y profesionales, en estudio o en locación, con luz y composición cuidadas.",
-      cover: { src: "assets/images/portraits/portrait-01.jpg", alt: "Retrato de una mujer frente a un muro rosa" },
+      cover: { src: "assets/images/portraits/portrait-01.jpg", alt: "Retrato de una mujer con sombrero vaquero negro y labios rojos" },
       images: [
-        { src: "assets/images/portraits/portrait-01.jpg", alt: "Mujer frente a un muro rosa" },
-        { src: "assets/images/portraits/portrait-02.jpg", alt: "Hombre con suéter tejido sobre fondo oscuro" },
-        { src: "assets/images/portraits/portrait-03.jpg", alt: "Perfil de una mujer con luz violeta" },
-        { src: "assets/images/portraits/portrait-04.jpg", alt: "Mujer joven junto a un lago" },
-        { src: "assets/images/portraits/portrait-05.jpg", alt: "Mujer con chaqueta bordada" },
-        { src: "assets/images/portraits/portrait-06.jpg", alt: "Hombre sonriente con suéter gris" },
-        { src: "assets/images/portraits/portrait-07.jpg", alt: "Mujer iluminada con luz azul" },
-        { src: "assets/images/portraits/portrait-08.jpg", alt: "Mujer con blusa negra transparente" },
-        { src: "assets/images/portraits/portrait-09.jpg", alt: "Mujer con chamarra de mezclilla" },
-        { src: "assets/images/portraits/portrait-10.jpg", alt: "Mujer con camisa a rayas al atardecer" },
-        { src: "assets/images/portraits/portrait-11.jpg", alt: "Hombre joven con sombrero negro" }
+        { src: "assets/images/portraits/portrait-01.jpg", alt: "Mujer con sombrero vaquero negro y labios rojos" },
+        { src: "assets/images/portraits/portrait-02.jpg", alt: "Mujer de cabello rizado con flores y pedrería sobre fondo rosa" },
+        { src: "assets/images/portraits/portrait-03.jpg", alt: "Primer plano de un rostro con maquillaje de pedrería" },
+        { src: "assets/images/portraits/portrait-04.jpg", alt: "Mujer con chamarra de piel y bolso rojo" },
+        { src: "assets/images/portraits/portrait-05.jpg", alt: "Mujer con camisa blanca y corbata cubriéndose el rostro con una revista" },
+        { src: "assets/images/portraits/portrait-06.jpg", alt: "Mirada de una mujer asomándose sobre una revista, en blanco y negro" },
+        { src: "assets/images/portraits/portrait-07.jpg", alt: "Mujer sentada en el piso sosteniendo una corbata, en blanco y negro" },
+        { src: "assets/images/portraits/portrait-08.jpg", alt: "Hombre cubriéndose medio rostro con la mano, en blanco y negro" },
+        { src: "assets/images/portraits/portrait-09.jpg", alt: "Primer plano de un hombre con la mano sobre el rostro" },
+        { src: "assets/images/portraits/portrait-10.jpg", alt: "Primer plano de mujer con maquillaje rosa y mano en el rostro" },
+        { src: "assets/images/portraits/portrait-11.jpg", alt: "Mujer con maquillaje rosa y manos en el cabello" },
+        { src: "assets/images/portraits/portrait-12.jpg", alt: "Mujer recostada con maquillaje azul sobre una superficie reflejante" },
+        { src: "assets/images/portraits/portrait-13.jpg", alt: "Mujer de cabello corto con maquillaje azul mirando sobre el hombro" },
+        { src: "assets/images/portraits/portrait-14.jpg", alt: "Mujer con maquillaje azul y blusa de satín" },
+        { src: "assets/images/portraits/portrait-15.jpg", alt: "Mujer de cabello largo con mano sobre el hombro" },
+        { src: "assets/images/portraits/portrait-16.jpg", alt: "Mujer de cabello corto con abrigo de pelo blanco sobre fondo vino" },
+        { src: "assets/images/portraits/portrait-17.jpg", alt: "Retrato con efecto de movimiento y abrigo de pelo blanco" },
+        { src: "assets/images/portraits/portrait-18.jpg", alt: "Detalle de labios y manos, en blanco y negro" }
       ]
     },
     {
@@ -105,58 +111,118 @@ window.SITE = {
       title: "Editorial / Moda",
       page: "pages/editorial.html",
       description: "Historias de moda, catálogos y campañas para marcas, con una estética cuidada y consistente.",
-      cover: { src: "assets/images/editorial/editorial-03.jpg", alt: "Editorial de moda frente a un muro verde con neón" },
+      cover: { src: "assets/images/editorial/editorial-09.jpg", alt: "Modelo recargada en una motocicleta bajo luz azul y violeta" },
       images: [
-        { src: "assets/images/editorial/editorial-01.jpg", alt: "Modelo con vestido blanco en unas escaleras" },
-        { src: "assets/images/editorial/editorial-02.jpg", alt: "Hombre sentado en una ventana circular" },
-        { src: "assets/images/editorial/editorial-03.jpg", alt: "Modelo con pantalón a rayas frente a un muro verde" },
-        { src: "assets/images/editorial/editorial-04.jpg", alt: "Modelo con conjunto amarillo en una cancha" },
-        { src: "assets/images/editorial/editorial-05.jpg", alt: "Mujer con abrigo a cuadros en la calle" },
-        { src: "assets/images/editorial/editorial-06.jpg", alt: "Mujer con suéter de cuello alto azul claro" },
-        { src: "assets/images/editorial/editorial-07.jpg", alt: "Vestido floral de verano junto al mar" },
-        { src: "assets/images/editorial/editorial-08.jpg", alt: "Mujer con sudadera frente a un muro azul" },
-        { src: "assets/images/editorial/editorial-09.jpg", alt: "Mujer pelirroja bajo un marco turquesa" },
-        { src: "assets/images/editorial/editorial-10.jpg", alt: "Mujer con lentes de sol frente a un muro amarillo" },
-        { src: "assets/images/editorial/editorial-11.jpg", alt: "Ropa en tonos neutros en un perchero" }
+        { src: "assets/images/editorial/editorial-01.jpg", alt: "Mujer con vestido negro posando en estudio, en blanco y negro" },
+        { src: "assets/images/editorial/editorial-02.jpg", alt: "Mujer con vestido negro y medias sobre fondo gris" },
+        { src: "assets/images/editorial/editorial-03.jpg", alt: "Mujer con sombrero vaquero y jeans acampanados" },
+        { src: "assets/images/editorial/editorial-04.jpg", alt: "Modelo con jersey de fútbol americano y cabello en movimiento" },
+        { src: "assets/images/editorial/editorial-05.jpg", alt: "Modelo con jersey número 16 y audífonos" },
+        { src: "assets/images/editorial/editorial-06.jpg", alt: "Modelo con jersey de béisbol mostrando una pelota" },
+        { src: "assets/images/editorial/editorial-07.jpg", alt: "Detalle de guante de béisbol, medias blancas y tacones" },
+        { src: "assets/images/editorial/editorial-08.jpg", alt: "Mujer con lentes de corazón sobre fondo lila" },
+        { src: "assets/images/editorial/editorial-09.jpg", alt: "Modelo recargada en una motocicleta bajo luz azul y violeta" },
+        { src: "assets/images/editorial/editorial-10.jpg", alt: "Modelo recostada junto a una motocicleta con luz rosa" },
+        { src: "assets/images/editorial/editorial-11.jpg", alt: "Modelo con chamarra negra sobre fondo rojo" },
+        { src: "assets/images/editorial/editorial-12.jpg", alt: "Mujer colocándose un casco de motocicleta" },
+        { src: "assets/images/editorial/editorial-13.jpg", alt: "Mujer en cuclillas con camisa blanca, en blanco y negro" },
+        { src: "assets/images/editorial/editorial-14.jpg", alt: "Mujer con camisa blanca y corbata sentada en el piso" },
+        { src: "assets/images/editorial/editorial-15.jpg", alt: "Mujer recostada en un sillón junto a una ventana, vista desde arriba" },
+        { src: "assets/images/editorial/editorial-16.jpg", alt: "Mujer recostada en un sillón, en blanco y negro" },
+        { src: "assets/images/editorial/editorial-17.jpg", alt: "Mujer pensativa recargada en una barra de cocina" },
+        { src: "assets/images/editorial/editorial-18.jpg", alt: "Mujer de pie junto a un balcón con vista a la ciudad" },
+        { src: "assets/images/editorial/editorial-19.jpg", alt: "Mujer recargada en una pared junto a la escalera" },
+        { src: "assets/images/editorial/editorial-20.jpg", alt: "Mujer bajando una escalera descalza, en blanco y negro" },
+        { src: "assets/images/editorial/editorial-21.jpg", alt: "Mujer recostada en un sillón mirando a cámara" },
+        { src: "assets/images/editorial/editorial-22.jpg", alt: "Mujer con las manos en el cabello, en blanco y negro" },
+        { src: "assets/images/editorial/editorial-23.jpg", alt: "Mujer recostada sobre sábanas blancas mirando a cámara" },
+        { src: "assets/images/editorial/editorial-24.jpg", alt: "Primer plano de una mujer recostada, en blanco y negro" },
+        { src: "assets/images/editorial/editorial-25.jpg", alt: "Modelo con chaqueta de vinil vino y falda larga negra, cabello en movimiento" },
+        { src: "assets/images/editorial/editorial-26.jpg", alt: "Modelo con chaqueta de vinil vino y falda amplia negra" },
+        { src: "assets/images/editorial/editorial-27.jpg", alt: "Detalle de chaqueta de vinil vino con estoperoles" },
+        { src: "assets/images/editorial/editorial-28.jpg", alt: "Modelo con chaqueta voluminosa color vino y maquillaje azul" },
+        { src: "assets/images/editorial/editorial-29.jpg", alt: "Modelo con chaqueta voluminosa vino y medias negras" },
+        { src: "assets/images/editorial/editorial-30.jpg", alt: "Modelo con body negro y medias en pose amplia" },
+        { src: "assets/images/editorial/editorial-31.jpg", alt: "Modelo en movimiento con exposición larga, en blanco y negro" },
+        { src: "assets/images/editorial/editorial-32.jpg", alt: "Modelo con body negro sentada en el piso del estudio" },
+        { src: "assets/images/editorial/editorial-33.jpg", alt: "Modelo sentada bajo luz azul intensa" },
+        { src: "assets/images/editorial/editorial-34.jpg", alt: "Modelo inclinada con chaqueta vino y tiras colgantes" },
+        { src: "assets/images/editorial/editorial-35.jpg", alt: "Mujer con maquillaje azul cubriéndose con el cuello de una chaqueta de vinil" },
+        { src: "assets/images/editorial/editorial-36.jpg", alt: "Primer plano de mujer con piercing y maquillaje violeta junto a una tira de vinil" },
+        { src: "assets/images/editorial/editorial-37.jpg", alt: "Modelo con vestido de satín azul y brazos sobre la cabeza" },
+        { src: "assets/images/editorial/editorial-38.jpg", alt: "Modelo con vestido negro recostada sobre una superficie reflejante" },
+        { src: "assets/images/editorial/editorial-39.jpg", alt: "Modelo de espaldas en cuclillas con vestido negro escotado" },
+        { src: "assets/images/editorial/editorial-40.jpg", alt: "Modelo recostada con maquillaje azul sobre una superficie reflejante" },
+        { src: "assets/images/editorial/editorial-41.jpg", alt: "Modelo recostada sobre un piso espejo con cielo nublado de fondo" },
+        { src: "assets/images/editorial/editorial-42.jpg", alt: "Modelo de perfil con vestido negro de espalda descubierta" },
+        { src: "assets/images/editorial/editorial-43.jpg", alt: "Modelo con vestido plateado drapeado y abertura en la pierna" },
+        { src: "assets/images/editorial/editorial-44.jpg", alt: "Modelo de cuerpo completo con vestido plateado sobre piso reflejante" },
+        { src: "assets/images/editorial/editorial-45.jpg", alt: "Modelo con vestido plateado en movimiento" },
+        { src: "assets/images/editorial/editorial-46.jpg", alt: "Modelo con vestido strapless verde lima" },
+        { src: "assets/images/editorial/editorial-47.jpg", alt: "Modelo con vestido verde lima y manos en la cintura" },
+        { src: "assets/images/editorial/editorial-48.jpg", alt: "Modelo con vestido verde lima y brazaletes dorados" },
+        { src: "assets/images/editorial/editorial-49.jpg", alt: "Modelo con vestido verde lima en pose de danza" },
+        { src: "assets/images/editorial/editorial-50.jpg", alt: "Modelo con vestido rojo de tul y brazos abiertos" },
+        { src: "assets/images/editorial/editorial-51.jpg", alt: "Modelo con vestido rojo en movimiento, retrato con barrido" },
+        { src: "assets/images/editorial/editorial-52.jpg", alt: "Modelo con vestido rojo en exposición larga" },
+        { src: "assets/images/editorial/editorial-53.jpg", alt: "Modelo con vestido rojo de tul mirando de lado" },
+        { src: "assets/images/editorial/editorial-54.jpg", alt: "Modelo con vestido rojo girando, efecto de movimiento" },
+        { src: "assets/images/editorial/editorial-55.jpg", alt: "Modelo con vestido rojo recostada en el piso del estudio" },
+        { src: "assets/images/editorial/editorial-56.jpg", alt: "Modelo con vestido rojo de tul apoyada en el piso" },
+        { src: "assets/images/editorial/editorial-57.jpg", alt: "Modelo con vestido azul índigo en penumbra" },
+        { src: "assets/images/editorial/editorial-58.jpg", alt: "Modelo con vestido azul índigo sosteniendo la tela" },
+        { src: "assets/images/editorial/editorial-59.jpg", alt: "Modelo con vestido azul índigo con luz lateral dramática" },
+        { src: "assets/images/editorial/editorial-60.jpg", alt: "Modelo con vestido azul con olán sobre fondo claro" },
+        { src: "assets/images/editorial/editorial-61.jpg", alt: "Modelo con vestido azul y brazos sobre la cabeza" },
+        { src: "assets/images/editorial/editorial-62.jpg", alt: "Retrato de mujer con cabello rizado y maquillaje plateado" },
+        { src: "assets/images/editorial/editorial-63.jpg", alt: "Primer plano de mujer de cabello rizado con manos en la cabeza" },
+        { src: "assets/images/editorial/editorial-64.jpg", alt: "Mujer con saco de piel y corbata recargada en un muro de concreto, en blanco y negro" },
+        { src: "assets/images/editorial/editorial-65.jpg", alt: "Mujer abriendo un saco largo frente a un muro de concreto, en blanco y negro" },
+        { src: "assets/images/editorial/editorial-66.jpg", alt: "Mujer con lentes oscuros de pie sobre un pedestal entre estructuras metálicas, en blanco y negro" },
+        { src: "assets/images/editorial/editorial-67.jpg", alt: "Mujer con lentes oscuros de pie sobre un pedestal entre estructuras metálicas" },
+        { src: "assets/images/editorial/editorial-68.jpg", alt: "Mujer con saco de piel y corbata vino sentada en una escalinata" },
+        { src: "assets/images/editorial/editorial-69.jpg", alt: "Mujer con lentes oscuros sentada en una escalinata, en blanco y negro" },
+        { src: "assets/images/editorial/editorial-70.jpg", alt: "Modelo con chaqueta de vinil vino y falda negra sobre fondo oscuro" },
+        { src: "assets/images/editorial/editorial-71.jpg", alt: "Mujer de cabello corto con vestido negro de satín sobre fondo vino" },
+        { src: "assets/images/editorial/editorial-72.jpg", alt: "Mujer con saco de piel recostada en una escalinata" },
+        { src: "assets/images/editorial/editorial-73.jpg", alt: "Mujer con corbata vino sentada en una escalinata" },
+        { src: "assets/images/editorial/editorial-74.jpg", alt: "Mujer con lentes oscuros en una escalinata, en blanco y negro" },
+        { src: "assets/images/editorial/editorial-75.jpg", alt: "Mujer de cabello corto con vestido negro y manos en la cintura sobre fondo vino" },
+        { src: "assets/images/editorial/editorial-76.jpg", alt: "Mujer con abrigo de pelo blanco recostada, en blanco y negro" },
+        { src: "assets/images/editorial/editorial-77.jpg", alt: "Mujer con abrigo de pelo rosa recostada sobre fondo vino" },
+        { src: "assets/images/editorial/editorial-78.jpg", alt: "Perfil de mujer de cabello corto con abrigo de pelo, en blanco y negro" },
+        { src: "assets/images/editorial/editorial-79.jpg", alt: "Mujer con vestido blanco de satín dentro de un marco dorado con flores" },
+        { src: "assets/images/editorial/editorial-80.jpg", alt: "Mujer sentada dentro de un marco dorado decorado con flores" },
+        { src: "assets/images/editorial/editorial-81.jpg", alt: "Mujer sentada con vestido blanco y marco dorado con flores" },
+        { src: "assets/images/editorial/editorial-82.jpg", alt: "Mujer con vestido blanco sentada junto a jarrones de flores" },
+        { src: "assets/images/editorial/editorial-83.jpg", alt: "Mujer apoyada en un marco con flores, en blanco y negro" },
+        { src: "assets/images/editorial/editorial-84.jpg", alt: "Mujer con vestido blanco sosteniendo un marco dorado inclinado" },
+        { src: "assets/images/editorial/editorial-85.jpg", alt: "Mujer recostada sobre telas blancas rodeada de flores" },
+        { src: "assets/images/editorial/editorial-86.jpg", alt: "Mujer sentada entre telas y flores con luz azul lavanda" },
+        { src: "assets/images/editorial/editorial-87.jpg", alt: "Mujer con vestido de satín sosteniendo una flor bajo luz azul" },
+        { src: "assets/images/editorial/editorial-88.jpg", alt: "Mujer con vestido blanco en exposición múltiple" }
       ]
     },
     {
       id: "weddings",
-      title: "Bodas",
+      title: "Eventos sociales",
       page: "pages/weddings.html",
-      description: "Cobertura de bodas cuidando los momentos clave, la luz y cada detalle del día.",
-      cover: { src: "assets/images/weddings/wedding-01.jpg", alt: "Novios en una playa de piedras" },
+      description: "Bodas, XV años, bautizos, primeras comuniones y otras celebraciones familiares, cuidando los momentos clave, la luz y cada detalle del día.",
+      cover: { src: "assets/images/weddings/wedding-03.jpg", alt: "Niña de primera comunión sonriendo frente a una fuente" },
       images: [
-        { src: "assets/images/weddings/wedding-01.jpg", alt: "Novios en una playa de piedras" },
-        { src: "assets/images/weddings/wedding-02.jpg", alt: "Beso en blanco y negro junto al mar" },
-        { src: "assets/images/weddings/wedding-03.jpg", alt: "Novia con su ramo a contraluz" },
-        { src: "assets/images/weddings/wedding-04.jpg", alt: "Pareja tomada de la mano" },
-        { src: "assets/images/weddings/wedding-05.jpg", alt: "Invitados celebrando a los recién casados" },
-        { src: "assets/images/weddings/wedding-06.jpg", alt: "Dos sillas decoradas con flores sobre el pasto" },
-        { src: "assets/images/weddings/wedding-07.jpg", alt: "Manos con anillos de boda sobre un ramo" },
-        { src: "assets/images/weddings/wedding-08.jpg", alt: "Ramo de novia con rosas color durazno" },
-        { src: "assets/images/weddings/wedding-09.jpg", alt: "Ceremonia al aire libre con globos blancos" },
-        { src: "assets/images/weddings/wedding-10.jpg", alt: "Dos anillos de boda dorados" },
-        { src: "assets/images/weddings/wedding-11.jpg", alt: "Mesa larga de recepción con flores" }
+        { src: "assets/images/weddings/wedding-01.jpg", alt: "Manos entrelazadas de una pareja, en blanco y negro" },
+        { src: "assets/images/weddings/wedding-02.jpg", alt: "Niña de primera comunión junto a su mamá en un jardín" },
+        { src: "assets/images/weddings/wedding-03.jpg", alt: "Niña de primera comunión sonriendo frente a una fuente" },
+        { src: "assets/images/weddings/wedding-04.jpg", alt: "Detalle de vestido blanco, marco dorado y flores" }
       ]
     },
     {
       id: "events",
       title: "Eventos",
       page: "pages/events.html",
-      description: "Conciertos, celebraciones y eventos corporativos cubiertos con discreción y energía.",
-      cover: { src: "assets/images/events/event-02.jpg", alt: "Confeti cayendo sobre el público" },
-      images: [
-        { src: "assets/images/events/event-01.jpg", alt: "Público frente a un escenario iluminado" },
-        { src: "assets/images/events/event-02.jpg", alt: "Confeti cayendo sobre el público" },
-        { src: "assets/images/events/event-03.jpg", alt: "Salón de conferencias preparado para un evento" },
-        { src: "assets/images/events/event-04.jpg", alt: "Teléfono en alto durante un concierto" },
-        { src: "assets/images/events/event-05.jpg", alt: "Mesas de banquete bajo una carpa a rayas" },
-        { src: "assets/images/events/event-06.jpg", alt: "Cañón de confeti sobre la pista de baile" },
-        { src: "assets/images/events/event-07.jpg", alt: "Público en un auditorio oscuro" },
-        { src: "assets/images/events/event-08.jpg", alt: "Público de festival bajo luces de colores" },
-        { src: "assets/images/events/event-09.jpg", alt: "Globos metálicos en una fiesta" }
-      ]
+      description: "Conciertos, conferencias y eventos corporativos cubiertos con discreción y energía.",
+      cover: null,
+      images: []   // Agrega aquí tus fotos de eventos (assets/images/events/)
     }
   ],
 
