@@ -3,3 +3,6 @@
 # Fotos originales en alta resolución (no se publican)
 _originals/
 .impeccable/
+
+# Respaldos creados al publicar
+respaldos/
