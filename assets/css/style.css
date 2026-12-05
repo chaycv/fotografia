@@ -503,6 +503,29 @@ img.is-loaded { opacity: 1; }
   .project__text, .project:nth-child(even) .project__text { grid-column: 1 / -1; order: 2; }
 }
 
+/* ---------- Floating WhatsApp button ---------- */
+.wa-fab {
+  position: fixed;
+  right: max(1.25rem, env(safe-area-inset-right));
+  bottom: max(1.25rem, env(safe-area-inset-bottom));
+  z-index: 1025;            /* above the page, below the menu (1045) and the photo viewer (2000) */
+  width: 3.5rem;
+  height: 3.5rem;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #168a4a;      /* WhatsApp green, deep enough for the white icon to read (4.4:1) */
+  color: #fff;
+  font-size: 1.6rem;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+  transition: transform 0.25s var(--ease), box-shadow 0.25s ease, background-color 0.25s ease;
+}
+.wa-fab:hover { opacity: 1; color: #fff; background: #11763e; transform: translateY(-2px); box-shadow: 0 10px 26px rgba(0, 0, 0, 0.22); }
+.wa-fab:active { transform: scale(0.96); }
+.wa-fab:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.wa-fab .bi { line-height: 1; }
+html.no-scroll .wa-fab { display: none; }   /* hidden while a photo is open */
+
 @media (max-width: 575.98px) {
   /* Stronger shade behind the hero text: on phones it sits over bright parts of the photo */
   .hero::after {
@@ -518,6 +541,7 @@ img.is-loaded { opacity: 1; }
   .lightbox__nav--prev { left: 0.5rem; }
   .lightbox__nav--next { right: 0.5rem; }
   .lightbox__stage { padding: 0 0.75rem 4.5rem; }
+  .wa-fab { width: 3.25rem; height: 3.25rem; font-size: 1.45rem; right: max(1rem, env(safe-area-inset-right)); bottom: max(1rem, env(safe-area-inset-bottom)); }
 }
 
 @media (prefers-reduced-motion: reduce) {

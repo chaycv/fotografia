@@ -49,6 +49,17 @@
       : ""
   };
 
+  /* ---------- Floating WhatsApp button (every page) ---------- */
+  if (links.whatsapp) {
+    var fab = document.createElement("a");
+    fab.className = "wa-fab";
+    fab.setAttribute("data-link", "whatsapp");
+    fab.setAttribute("aria-label", "Escríbeme por WhatsApp");
+    fab.title = "Escríbeme por WhatsApp";
+    fab.innerHTML = '<i class="bi bi-whatsapp" aria-hidden="true"></i>';
+    document.body.appendChild(fab);
+  }
+
   /* ---------- Fill text & links from config ---------- */
   $$("[data-site]").forEach(function (el) {
     var value = SITE[el.getAttribute("data-site")];
