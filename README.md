@@ -12,8 +12,8 @@ photographer-portfolio/
 │   ├── portfolio.html         Resumen de todas las categorías
 │   ├── portraits.html         Galería: Retratos
 │   ├── editorial.html         Galería: Editorial / Moda
-│   ├── weddings.html          Galería: Eventos sociales (bodas, XV años, bautizos, comuniones)
-│   ├── events.html            Galería: Eventos
+│   ├── events.html            Galería: Eventos (bodas, XV años, bautizos, pasarelas, deportes)
+│   ├── weddings.html          Redirige a events.html (enlaces antiguos)
 │   ├── about.html             Sobre mí, servicios y proceso
 │   └── contact.html           WhatsApp, teléfono, Instagram, dirección
 ├── assets/
@@ -22,7 +22,7 @@ photographer-portfolio/
 │   ├── js/main.js             Galería, visor, menú (no hace falta editarlo)
 │   └── images/
 │       ├── hero/              Fotos grandes del inicio (horizontales)
-│       ├── portraits/  editorial/  weddings/  events/
+│       ├── portraits/  editorial/  events/
 │       ├── about/             Foto de "Sobre mí" y foto de detalle
 │       └── favicon.svg        Icono de la pestaña
 └── README.md

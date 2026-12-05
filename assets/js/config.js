@@ -218,31 +218,29 @@ window.SITE = {
       ]
     },
     {
-      id: "weddings",
-      title: "Eventos sociales",
-      page: "pages/weddings.html",
-      description: "Bodas, XV años, bautizos, primeras comuniones y otras celebraciones familiares, cuidando los momentos clave, la luz y cada detalle del día.",
-      cover: { src: "assets/images/weddings/wedding-03.jpg", alt: "Niña de primera comunión sonriendo frente a una fuente" },
-      images: [
-        { src: "assets/images/weddings/wedding-01.jpg", alt: "Manos entrelazadas de una pareja, en blanco y negro" },
-        { src: "assets/images/weddings/wedding-02.jpg", alt: "Niña de primera comunión junto a su mamá en un jardín" },
-        { src: "assets/images/weddings/wedding-03.jpg", alt: "Niña de primera comunión sonriendo frente a una fuente" },
-        { src: "assets/images/weddings/wedding-04.jpg", alt: "Detalle de vestido blanco, marco dorado y flores" },
-        { src: "assets/images/weddings/wedding-05.jpg", alt: "Pareja tomada de la mano caminando en un parque" },
-        { src: "assets/images/weddings/wedding-06.jpg", alt: "Niña de primera comunión con vestido blanco frente a una puerta de madera" }
-      ]
-    },
-    {
       id: "events",
       title: "Eventos",
       page: "pages/events.html",
-      description: "Pasarelas, deportes, espectáculos y celebraciones cubiertos con discreción y energía.",
+      description: "Bodas, XV años, bautizos, primeras comuniones, pasarelas, espectáculos y eventos deportivos, cuidando los momentos clave, la luz y cada detalle.",
       cover: { src: "assets/images/events/event-18.jpg", alt: "Luchador levantando su máscara de campeón entre luces y chisperos" },
       images: [
         { src: "assets/images/events/event-01.jpg", alt: "Quinceañera con vestido azul rey y ramo de flores bajo unos arcos" },
         { src: "assets/images/events/event-02.jpg", alt: "Quinceañera con tiara y vestido azul rey posando con las manos en el cabello" },
         { src: "assets/images/events/event-03.jpg", alt: "Quinceañera con vestido azul rey sentada en un jardín" },
+        { src: "assets/images/events/event-21.jpg", alt: "Manos entrelazadas de una pareja, en blanco y negro" },
+        { src: "assets/images/events/event-22.jpg", alt: "Niña de primera comunión junto a su mamá en un jardín" },
+        { src: "assets/images/events/event-23.jpg", alt: "Niña de primera comunión sonriendo frente a una fuente" },
+        { src: "assets/images/events/event-24.jpg", alt: "Detalle de vestido blanco, marco dorado y flores" },
+        { src: "assets/images/events/event-25.jpg", alt: "Pareja tomada de la mano caminando en un parque" },
+        { src: "assets/images/events/event-26.jpg", alt: "Niña de primera comunión con vestido blanco frente a una puerta de madera" },
+        { src: "assets/images/events/event-17.jpg", alt: "Propuesta de matrimonio entre chisperos de luz" },
         { src: "assets/images/events/event-04.jpg", alt: "Grupo de mujeres con sombreros vaqueros sobre vías de tren" },
+        { src: "assets/images/events/event-14.jpg", alt: "Modelos con ropa de arte urbano en una pasarela con luces" },
+        { src: "assets/images/events/event-15.jpg", alt: "Modelo con atuendo blanco y rojo en pasarela con humo y luces" },
+        { src: "assets/images/events/event-16.jpg", alt: "Modelo con vestido oscuro en pasarela con humo y círculo luminoso" },
+        { src: "assets/images/events/event-19.jpg", alt: "Modelo con abrigo de plumas negras en pasarela, en blanco y negro" },
+        { src: "assets/images/events/event-20.jpg", alt: "Modelo con alas de plumas frente al público, en blanco y negro" },
+        { src: "assets/images/events/event-18.jpg", alt: "Luchador levantando su máscara de campeón entre luces y chisperos" },
         { src: "assets/images/events/event-05.jpg", alt: "Jugadores de fútbol americano con uniforme azul en el campo junto al árbitro" },
         { src: "assets/images/events/event-06.jpg", alt: "Línea de golpeo en un partido de fútbol americano" },
         { src: "assets/images/events/event-07.jpg", alt: "Jugadores de fútbol americano con casco esperando en la banda" },
@@ -251,14 +249,7 @@ window.SITE = {
         { src: "assets/images/events/event-10.jpg", alt: "Jugador número 87 corriendo con el balón" },
         { src: "assets/images/events/event-11.jpg", alt: "Jugada de fútbol americano con bloqueos y corredor con el balón" },
         { src: "assets/images/events/event-12.jpg", alt: "Jugador número 19 con casco blanco en el campo" },
-        { src: "assets/images/events/event-13.jpg", alt: "Retrato de jugador número 19 de fútbol americano" },
-        { src: "assets/images/events/event-14.jpg", alt: "Modelos con ropa de arte urbano en una pasarela con luces" },
-        { src: "assets/images/events/event-15.jpg", alt: "Modelo con atuendo blanco y rojo en pasarela con humo y luces" },
-        { src: "assets/images/events/event-16.jpg", alt: "Modelo con vestido oscuro en pasarela con humo y círculo luminoso" },
-        { src: "assets/images/events/event-17.jpg", alt: "Propuesta de matrimonio entre chisperos de luz" },
-        { src: "assets/images/events/event-18.jpg", alt: "Luchador levantando su máscara de campeón entre luces y chisperos" },
-        { src: "assets/images/events/event-19.jpg", alt: "Modelo con abrigo de plumas negras en pasarela, en blanco y negro" },
-        { src: "assets/images/events/event-20.jpg", alt: "Modelo con alas de plumas frente al público, en blanco y negro" }
+        { src: "assets/images/events/event-13.jpg", alt: "Retrato de jugador número 19 de fútbol americano" }
       ]
     }
   ],
