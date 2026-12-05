@@ -108,18 +108,6 @@
     window.addEventListener("scroll", onScroll, { passive: true });
   }
 
-  /* ---------- Featured categories (home) ---------- */
-  var featured = $("[data-featured]");
-  if (featured) {
-    featured.innerHTML = (SITE.categories || []).map(function (c, i) {
-      return '<a class="feature feature--' + (i + 1) + ' reveal" href="' + esc(url(c.page)) + '">' +
-        '<figure class="feature__media">' + img(c.cover) + "</figure>" +
-        '<div class="feature__meta"><span class="index">' + pad(i + 1) + "</span>" +
-        '<h3 class="feature__title">' + esc(c.title) + "</h3>" +
-        '<span class="feature__count">' + c.images.length + " fotos</span></div></a>";
-    }).join("");
-  }
-
   /* ---------- Selected frames (home) ---------- */
   var selected = $("[data-selected]");
   if (selected && SITE.selected) {
@@ -127,14 +115,16 @@
   }
 
   /* ---------- Portfolio index ---------- */
+  // Used on the Portfolio page and on the home page ("Servicios").
   var index = $("[data-category-index]");
   if (index) {
+    var titleTag = index.getAttribute("data-heading") === "h3" ? "h3" : "h2";
     index.innerHTML = (SITE.categories || []).map(function (c, i) {
       return '<article class="project reveal">' +
         '<a class="project__media" href="' + esc(url(c.page)) + '" tabindex="-1" aria-hidden="true">' + img(c.cover) + "</a>" +
         '<div class="project__text">' +
         '<span class="index">' + pad(i + 1) + " / " + pad(SITE.categories.length) + "</span>" +
-        '<h2 class="project__title"><a href="' + esc(url(c.page)) + '">' + esc(c.title) + "</a></h2>" +
+        '<' + titleTag + ' class="project__title"><a href="' + esc(url(c.page)) + '">' + esc(c.title) + "</a></" + titleTag + ">" +
         '<p class="project__desc">' + esc(c.description) + "</p>" +
         '<a class="link-arrow" href="' + esc(url(c.page)) + '">Ver galería <span aria-hidden="true">→</span></a>' +
         "</div></article>";

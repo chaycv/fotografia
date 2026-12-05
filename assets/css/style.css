@@ -202,46 +202,15 @@ img.is-loaded { opacity: 1; }
 }
 .section-title { font-size: clamp(2.4rem, 5vw, 4.4rem); margin: 0.6rem 0 0; }
 
-/* ---------- Featured categories (home, editorial grid) ---------- */
-.features {
-  display: grid;
-  grid-template-columns: repeat(12, 1fr);
-  column-gap: clamp(1rem, 2.5vw, 2.5rem);
-  row-gap: clamp(3rem, 6vw, 6rem);
-}
-.feature { display: block; }
-.feature:hover { opacity: 1; }
-.feature--1 { grid-column: 1 / span 7; }
-.feature--2 { grid-column: 9 / span 4; align-self: end; }
-.feature--3 { grid-column: 2 / span 4; }
-.feature--4 { grid-column: 7 / span 6; margin-top: clamp(0rem, 10vw, 9rem); }
-.feature:nth-child(n+5) { grid-column: span 6; } /* extra categories beyond 4 */
-.feature:nth-child(n+5) .feature__media { aspect-ratio: 3 / 2; }
-.feature--1 .feature__media { aspect-ratio: 4 / 5; }
-.feature--2 .feature__media { aspect-ratio: 3 / 4; }
-.feature--3 .feature__media { aspect-ratio: 3 / 4; }
-.feature--4 .feature__media { aspect-ratio: 4 / 5; }
-
-.feature__media, .project__media, .gallery__btn, .media-frame { overflow: hidden; margin: 0; background: #e7e3dc; }
-.feature__media img, .project__media img {
+/* ---------- Category covers (portfolio list) ---------- */
+.project__media, .gallery__btn, .media-frame { overflow: hidden; margin: 0; background: #e7e3dc; }
+.project__media img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   transition: transform 1.4s var(--ease), opacity 0.8s ease;
 }
-.feature:hover .feature__media img,
 .project__media:hover img { transform: scale(1.035); }
-
-.feature__meta {
-  display: flex;
-  align-items: baseline;
-  gap: 1rem;
-  padding-top: 1.1rem;
-  border-bottom: 1px solid transparent;
-}
-.feature__title { font-size: clamp(1.6rem, 2.4vw, 2.2rem); margin: 0; flex: 1; transition: font-style 0.3s; }
-.feature:hover .feature__title { font-style: italic; }
-.feature__count { font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }
 
 /* ---------- Galleries (masonry using CSS columns) ---------- */
 .gallery { column-count: 3; column-gap: clamp(0.75rem, 1.6vw, 1.5rem); }
@@ -440,12 +409,6 @@ img.is-loaded { opacity: 1; }
 /* ---------- Responsive ---------- */
 @media (max-width: 991.98px) {
   :root { --header-h: 72px; }
-  .features { row-gap: 3.5rem; }
-  .feature--1 { grid-column: 1 / -1; }
-  .feature--2 { grid-column: 1 / span 6; }
-  .feature--3 { grid-column: 7 / span 6; align-self: end; }
-  .feature--4 { grid-column: 1 / -1; margin-top: 0; }
-  .feature--4 .feature__media { aspect-ratio: 3 / 2; }
   .gallery { column-count: 2; }
   .project__media, .project:nth-child(even) .project__media { grid-column: 1 / -1; order: 1; margin-bottom: 1.8rem; }
   .project__text, .project:nth-child(even) .project__text { grid-column: 1 / -1; order: 2; }
@@ -475,7 +438,6 @@ img.is-loaded { opacity: 1; }
 html.no-scroll .wa-fab { display: none; }   /* hidden while a photo is open */
 
 @media (max-width: 575.98px) {
-  .feature--2, .feature--3, .feature:nth-child(n+5) { grid-column: 1 / -1; }
   .gallery { column-count: 1; }
   .gallery--selected { column-count: 2; }
   .contact-list li { grid-template-columns: 1fr; gap: 0.2rem; }
