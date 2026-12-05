@@ -120,7 +120,7 @@ window.SITE = {
       title: "Editorial / Moda",
       page: "pages/editorial.html",
       description: "Historias de moda, catálogos y campañas para marcas, con una estética cuidada y consistente.",
-      cover: { src: "assets/images/editorial/editorial-09.jpg", alt: "Modelo recargada en una motocicleta bajo luz azul y violeta" },
+      cover: { src: "assets/images/editorial/editorial-24.jpg", alt: "Modelo recargada en una motocicleta bajo luz azul y violeta" },
       images: [
         { src: "assets/images/editorial/editorial-01.jpg", alt: "Mujer con vestido negro posando en estudio, en blanco y negro" },
         { src: "assets/images/editorial/editorial-02.jpg", alt: "Mujer con vestido negro y medias sobre fondo gris" },
@@ -232,7 +232,7 @@ window.SITE = {
       title: "Eventos",
       page: "pages/events.html",
       description: "Bodas, XV años, bautizos, primeras comuniones, pasarelas, espectáculos y eventos deportivos, cuidando los momentos clave, la luz y cada detalle.",
-      cover: { src: "assets/images/events/event-18.jpg", alt: "Luchador levantando su máscara de campeón entre luces y chisperos" },
+      cover: { src: "assets/images/events/event-21.jpg", alt: "Luchador levantando su máscara de campeón entre luces y chisperos" },
       images: [
         { src: "assets/images/events/event-01.jpg", alt: "Quinceañera con vestido azul rey y ramo de flores bajo unos arcos" },
         { src: "assets/images/events/event-02.jpg", alt: "Quinceañera con tiara y vestido azul rey posando con las manos en el cabello" },
