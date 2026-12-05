@@ -385,6 +385,8 @@ img.is-loaded { opacity: 1; }
 .lightbox__nav { font-size: 1.5rem; transition: opacity 0.3s; }
 .lightbox.is-single .lightbox__nav { visibility: hidden; }
 .lightbox__stage {
+  grid-column: 2;   /* always the middle column: on phones the arrows are fixed and leave the grid */
+  grid-row: 2;
   margin: 0;
   min-height: 0;
   display: flex;
