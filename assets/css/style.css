@@ -278,7 +278,8 @@ img.is-loaded { opacity: 1; }
 
 /* ---------- About ---------- */
 .media-frame img { width: 100%; height: 100%; object-fit: cover; }
-.about-portrait { aspect-ratio: 4 / 5; }
+.about-portrait { aspect-ratio: 2 / 3; }   /* same shape as the photo: shown whole, subject centered */
+.about-portrait img { object-position: 50% 50%; }
 @media (min-width: 992px) {
   .sticky-media { position: sticky; top: calc(var(--header-h) + 1rem); }
 }
