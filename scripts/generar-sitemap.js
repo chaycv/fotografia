@@ -18,7 +18,7 @@ const out = [
   entry("/", "1.0", [...(S.selected || [])]),
   entry("/pages/portfolio.html", "0.9", S.categories.map((c) => c.cover).filter(Boolean)),
   ...S.categories.map((c) => entry("/" + c.page, "0.9", c.images)),
-  entry("/pages/about.html", "0.7", [S.about.image, S.about.detailImage]),
+  entry("/pages/about.html", "0.7", [S.about.image].filter(Boolean)),
   entry("/pages/contact.html", "0.8"),
   "</urlset>", "",
 ].join("\n");

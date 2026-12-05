@@ -249,7 +249,6 @@ window.SITE = {
 
   /* ---------- Página "Sobre mí" ---------- */
   about: {
-    image: { src: "assets/images/about/photographer.jpg", alt: "Isaias Carrera Ventura sentado en un cubo blanco bajo una lámpara de estudio, en blanco y negro" },
-    detailImage: { src: "assets/images/about/studio-detail.jpg", alt: "Retrato de Isaias Carrera Ventura con lentes y chamarra de piel sobre fondo azul oscuro" }
+    image: { src: "assets/images/about/photographer.jpg", alt: "Isaias Carrera Ventura sentado en un cubo blanco bajo una lámpara de estudio, en blanco y negro" }
   }
 };
