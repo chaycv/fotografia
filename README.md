@@ -16,6 +16,8 @@ photographer-portfolio/
 │   ├── weddings.html          Redirige a events.html (enlaces antiguos)
 │   ├── about.html             Sobre mí, servicios y proceso
 │   └── contact.html           WhatsApp, teléfono, Instagram, dirección
+├── robots.txt / sitemap.xml  SEO (ver "SEO" abajo)
+├── scripts/generar-sitemap.js  Regenera sitemap.xml
 ├── assets/
 │   ├── css/style.css          Estilos (colores y tipografías al inicio)
 │   ├── js/config.js           ★ TU CONTENIDO: nombre, contacto, proceso, fotos
@@ -81,11 +83,34 @@ Para cambiar solo el nombre visible de una categoría, edita su `title` en `conf
 En `assets/css/style.css`, cambia las variables de `:root` (`--bg`, `--ink`, `--muted`…).
 Las tipografías son Cormorant Garamond + Inter (Google Fonts).
 
+## SEO
+
+El sitio está preparado para el dominio **https://isaiascv.com**:
+
+- Cada página tiene su título y descripción pensados para búsquedas como
+  "fotógrafo en Aguascalientes" o "fotografía de XV años en Aguascalientes". Están en el `<head>` de cada HTML.
+- Vista previa al compartir en WhatsApp/Facebook: imágenes de 1200×630 en `assets/images/og/`.
+- Datos del negocio para Google (dirección, teléfono, Instagram) en el `<head>` de `index.html`
+  (bloque `application/ld+json`). Si cambias teléfono o dirección en `config.js`, cámbialos también ahí.
+- `robots.txt` y `sitemap.xml` en la raíz. El sitemap incluye todas las fotos para Google Imágenes.
+
+**Cuando agregues fotos**, regenera el sitemap y súbelo:
+
+```
+node scripts/generar-sitemap.js
+```
+
+**Si cambias de dominio**, busca y reemplaza `https://isaiascv.com` en todos los archivos.
+
+Después de publicar, da de alta el sitio en [Google Search Console](https://search.google.com/search-console)
+y envía `https://isaiascv.com/sitemap.xml`. Crear o reclamar tu perfil en
+[Google Business Profile](https://business.google.com) es lo que más ayuda a aparecer en búsquedas locales y en Maps.
+
 ## Publicar por FTP
 
 1. Conéctate a tu hosting con un cliente FTP (FileZilla, Cyberduck…).
 2. Abre la carpeta pública (`public_html`, `www` o `htdocs`).
-3. Sube **el contenido** de `photographer-portfolio/` (`index.html`, `pages/`, `assets/`).
+3. Sube **el contenido** de `photographer-portfolio/` (`index.html`, `pages/`, `assets/`, `robots.txt`, `sitemap.xml`).
 4. Abre tu dominio. Listo: sin configuración, base de datos ni línea de comandos.
 
 No hace falta subir los archivos ocultos `.DS_Store`. Todas las rutas son relativas: también funciona en una

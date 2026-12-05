@@ -155,7 +155,6 @@
       $$("[data-cat-title]").forEach(function (el) { el.textContent = cat.title; });
       $$("[data-cat-desc]").forEach(function (el) { el.textContent = cat.description; });
       $$("[data-cat-count]").forEach(function (el) { el.textContent = pad(pos + 1) + " — " + cat.images.length + " fotos"; });
-      document.title = cat.title + " — " + (SITE.name || "");
       var gallery = $("[data-gallery]");
       if (gallery) renderGallery(gallery, cat.images, cat.id);
       var nextLink = $("[data-next]");
