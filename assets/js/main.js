@@ -108,48 +108,6 @@
     window.addEventListener("scroll", onScroll, { passive: true });
   }
 
-  /* ---------- Hero slideshow ---------- */
-  // Only the first photo loads with the page; each next photo is fetched one
-  // slide ahead, so a long carousel doesn't download every image up front.
-  var hero = $("[data-hero]");
-  var heroList = (SITE.hero || []).map(withGalleryAlt);
-  if (hero && heroList.length) {
-    hero.innerHTML = heroList.map(function (h, i) {
-      var tag = i === 0
-        ? img(h, "", "high")
-        : '<img data-src="' + esc(url(h.src)) + '" alt="' + esc(h.alt) + '" decoding="async">';
-      return '<div class="hero__slide' + (i === 0 ? " is-active" : "") + '">' + tag + "</div>";
-    }).join("");
-    var slides = $$(".hero__slide", hero);
-    // Keep each photo's subject in frame when the screen crops it (phones, tablets).
-    slides.forEach(function (slide, i) {
-      if (heroList[i].focus) $("img", slide).style.objectPosition = heroList[i].focus;
-    });
-    var loadSlide = function (i) {
-      var im = $("img", slides[i]);
-      if (im && im.getAttribute("data-src")) {
-        im.src = im.getAttribute("data-src");
-        im.removeAttribute("data-src");
-      }
-      return im;
-    };
-    if (slides.length > 1 && !reduceMotion) {
-      var current = 0;
-      var preloadNext = function () { loadSlide((current + 1) % slides.length); };
-      if (document.readyState === "complete") preloadNext();
-      else window.addEventListener("load", preloadNext);
-      setInterval(function () {
-        var next = (current + 1) % slides.length;
-        var nextImg = loadSlide(next);
-        if (nextImg && !nextImg.complete) return;   // still downloading: wait for the next tick
-        slides[current].classList.remove("is-active");
-        current = next;
-        slides[current].classList.add("is-active");
-        preloadNext();
-      }, 6000);
-    }
-  }
-
   /* ---------- Featured categories (home) ---------- */
   var featured = $("[data-featured]");
   if (featured) {

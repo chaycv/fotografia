@@ -23,7 +23,6 @@ photographer-portfolio/
 │   ├── js/config.js           ★ TU CONTENIDO: nombre, contacto, proceso, fotos
 │   ├── js/main.js             Galería, visor, menú (no hace falta editarlo)
 │   └── images/
-│       ├── hero/              Fotos grandes del inicio (horizontales)
 │       ├── portraits/  editorial/  events/
 │       ├── about/             Foto de "Sobre mí" y foto de detalle
 │       └── favicon.svg        Icono de la pestaña
@@ -46,7 +45,7 @@ TextEdit en modo texto plano).
 | Dirección (con enlace a Google Maps) | `address`, `city` |
 | Disponibilidad | `availability` — vacío = oculto |
 | Proceso de trabajo (inicio y "Sobre mí") | `process` |
-| Fotos del inicio | `hero`, `selected` |
+| Fotos del inicio | `selected` |
 | Galerías, títulos, descripciones, portadas | `categories` |
 | Fotos de "Sobre mí" | `about` |
 

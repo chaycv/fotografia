@@ -58,33 +58,6 @@ window.SITE = {
   ],
 
   /* ---------- Página de inicio ---------- */
-  // Imágenes grandes del inicio: carrusel que cambia cada 6 segundos. Solo fotos horizontales.
-  // "focus" = la parte de la foto que debe verse siempre en celulares y tablets
-  // ("horizontal vertical": "0% 50%" = izquierda, "50% 50%" = centro, "100% 50%" = derecha).
-  hero: [
-    { src: "assets/images/hero/hero-01.jpg", alt: "Mujer con vestido blanco recostada entre telas y flores", focus: "88% 50%" },
-    { src: "assets/images/editorial/editorial-87.jpg", alt: "Mujer con vestido de satín sosteniendo una flor bajo luz azul", focus: "48% 50%" },
-    { src: "assets/images/events/event-17.jpg", alt: "Propuesta de matrimonio entre chisperos de luz", focus: "52% 50%" },
-    { src: "assets/images/editorial/editorial-14.jpg", alt: "Mujer con camisa blanca y corbata sentada en el piso", focus: "32% 50%" },
-    { src: "assets/images/events/event-03.jpg", alt: "Quinceañera con vestido azul rey sentada en un jardín", focus: "50% 50%" },
-    { src: "assets/images/portraits/portrait-12.jpg", alt: "Mujer recostada con maquillaje azul sobre una superficie reflejante", focus: "62% 50%" },
-    { src: "assets/images/events/event-15.jpg", alt: "Modelo con atuendo blanco y rojo en pasarela con humo y luces", focus: "58% 50%" },
-    { src: "assets/images/editorial/editorial-56.jpg", alt: "Modelo con vestido rojo de tul apoyada en el piso", focus: "62% 50%" },
-    { src: "assets/images/events/event-22.jpg", alt: "Niña de primera comunión junto a su mamá en un jardín", focus: "52% 50%" },
-    { src: "assets/images/events/event-10.jpg", alt: "Jugador número 87 corriendo con el balón", focus: "58% 50%" },
-    { src: "assets/images/events/event-26.jpg", alt: "Niña de primera comunión con vestido blanco frente a una puerta de madera", focus: "60% 50%" },
-    { src: "assets/images/events/event-14.jpg", alt: "Modelos con ropa de arte urbano en una pasarela con luces", focus: "50% 50%" },
-    { src: "assets/images/events/event-04.jpg", alt: "Grupo de mujeres con sombreros vaqueros sobre vías de tren", focus: "50% 50%" },
-    { src: "assets/images/events/event-12.jpg", alt: "Jugador número 19 con casco blanco en el campo", focus: "68% 50%" },
-    { src: "assets/images/events/event-16.jpg", alt: "Modelo con vestido oscuro en pasarela con humo y círculo luminoso", focus: "50% 50%" },
-    { src: "assets/images/events/event-05.jpg", alt: "Jugadores de fútbol americano con uniforme azul en el campo junto al árbitro", focus: "35% 50%" },
-    { src: "assets/images/events/event-20.jpg", alt: "Modelo con alas de plumas frente al público, en blanco y negro", focus: "35% 50%" },
-    { src: "assets/images/events/event-06.jpg", alt: "Línea de golpeo en un partido de fútbol americano", focus: "50% 50%" },
-    { src: "assets/images/events/event-09.jpg", alt: "Corredor de fútbol americano avanzando con el balón entre defensas", focus: "55% 50%" },
-    { src: "assets/images/events/event-07.jpg", alt: "Jugadores de fútbol americano con casco esperando en la banda", focus: "75% 50%" },
-    { src: "assets/images/events/event-11.jpg", alt: "Jugada de fútbol americano con bloqueos y corredor con el balón", focus: "88% 50%" },
-    { src: "assets/images/events/event-08.jpg", alt: "Jugadores de fútbol americano en la banda junto al marcador de downs", focus: "55% 50%" }
-  ],
 
   // Pequeña selección de fotos favoritas en el inicio.
   selected: [
