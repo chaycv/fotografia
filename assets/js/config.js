@@ -216,7 +216,15 @@ window.SITE = {
         { src: "assets/images/editorial/editorial-92.jpg", alt: "Modelo con corsé blanco y falda de olanes sobre fondo rosa" },
         { src: "assets/images/editorial/editorial-93.jpg", alt: "Modelo de perfil con corsé blanco y falda de olanes sobre fondo rosa" },
         { src: "assets/images/editorial/editorial-94.jpg", alt: "Mujer con vestido negro largo y mascada al vuelo sobre fondo oscuro" },
-        { src: "assets/images/editorial/editorial-95.jpg", alt: "Mujer con chaleco y falda sastre con abertura, en blanco y negro" }
+        { src: "assets/images/editorial/editorial-95.jpg", alt: "Mujer con chaleco y falda sastre con abertura, en blanco y negro" },
+        { src: "assets/images/editorial/editorial-96.jpg", alt: "Modelo rubia con body negro recostada sobre fondo blanco" },
+        { src: "assets/images/editorial/editorial-97.jpg", alt: "Modelo con body y medias negras recostada con las piernas en alto" },
+        { src: "assets/images/editorial/editorial-98.jpg", alt: "Modelo recostada con brazalete plateado y manos en el rostro, en blanco y negro" },
+        { src: "assets/images/editorial/editorial-99.jpg", alt: "Modelo con vestido de encaje y mangas de organza bajo luz azul" },
+        { src: "assets/images/editorial/editorial-100.jpg", alt: "Modelo con vestido de encaje y mangas de organza, manos en la cintura, bajo luz azul" },
+        { src: "assets/images/editorial/editorial-101.jpg", alt: "Modelo con mangas de organza en penumbra con luz lateral" },
+        { src: "assets/images/editorial/editorial-102.jpg", alt: "Modelo con mangas voluminosas de organza y manos en la cabeza sobre fondo gris" },
+        { src: "assets/images/editorial/editorial-103.jpg", alt: "Modelo de cuerpo completo con vestido de encaje y mangas de organza sobre fondo gris" }
       ]
     },
     {
