@@ -67,12 +67,12 @@ window.SITE = {
 
   // Pequeña selección de fotos favoritas en el inicio.
   selected: [
-    { src: "assets/images/editorial/editorial-43.jpg", alt: "Modelo con vestido plateado drapeado y abertura en la pierna" },
-    { src: "assets/images/portraits/portrait-01.jpg", alt: "Retrato de una mujer con sombrero vaquero negro y labios rojos" },
-    { src: "assets/images/editorial/editorial-53.jpg", alt: "Modelo con vestido rojo de tul mirando de lado" },
-    { src: "assets/images/editorial/editorial-35.jpg", alt: "Mujer con maquillaje azul cubriéndose con el cuello de una chaqueta de vinil" },
-    { src: "assets/images/editorial/editorial-67.jpg", alt: "Mujer con lentes oscuros de pie sobre un pedestal entre estructuras metálicas" },
-    { src: "assets/images/portraits/portrait-13.jpg", alt: "Mujer de cabello corto con maquillaje azul mirando sobre el hombro" }
+    { src: "assets/images/editorial/editorial-21.jpg", alt: "Mujer recostada en un sillón mirando a cámara" },
+    { src: "assets/images/portraits/portrait-04.jpg", alt: "Mujer con chamarra de piel y bolso rojo" },
+    { src: "assets/images/editorial/editorial-55.jpg", alt: "Modelo con vestido rojo recostada en el piso del estudio" },
+    { src: "assets/images/editorial/editorial-80.jpg", alt: "Mujer sentada dentro de un marco dorado decorado con flores" },
+    { src: "assets/images/editorial/editorial-98.jpg", alt: "Modelo recostada con brazalete plateado y manos en el rostro, en blanco y negro" },
+    { src: "assets/images/portraits/portrait-25.jpg", alt: "Hombre con camisa negra y pantalón blanco sobre fondo rojo" }
   ],
 
   /* ---------- Categorías del portafolio ----------
@@ -86,7 +86,7 @@ window.SITE = {
       title: "Retratos",
       page: "pages/portraits.html",
       description: "Retratos personales y profesionales, en estudio o en locación, con luz y composición cuidadas.",
-      cover: { src: "assets/images/portraits/portrait-01.jpg", alt: "Retrato de una mujer con sombrero vaquero negro y labios rojos" },
+      cover: { src: "assets/images/portraits/portrait-01.jpg", alt: "Mujer con sombrero vaquero negro y labios rojos" },
       images: [
         { src: "assets/images/portraits/portrait-01.jpg", alt: "Mujer con sombrero vaquero negro y labios rojos" },
         { src: "assets/images/portraits/portrait-02.jpg", alt: "Mujer de cabello rizado con flores y pedrería sobre fondo rosa" },
@@ -120,7 +120,7 @@ window.SITE = {
       title: "Editorial / Moda",
       page: "pages/editorial.html",
       description: "Historias de moda, catálogos y campañas para marcas, con una estética cuidada y consistente.",
-      cover: { src: "assets/images/editorial/editorial-24.jpg", alt: "Modelo recargada en una motocicleta bajo luz azul y violeta" },
+      cover: { src: "assets/images/editorial/editorial-24.jpg", alt: "Primer plano de una mujer recostada, en blanco y negro" },
       images: [
         { src: "assets/images/editorial/editorial-01.jpg", alt: "Mujer con vestido negro posando en estudio, en blanco y negro" },
         { src: "assets/images/editorial/editorial-02.jpg", alt: "Mujer con vestido negro y medias sobre fondo gris" },
@@ -232,7 +232,7 @@ window.SITE = {
       title: "Eventos",
       page: "pages/events.html",
       description: "Bodas, XV años, bautizos, primeras comuniones, pasarelas, espectáculos y eventos deportivos, cuidando los momentos clave, la luz y cada detalle.",
-      cover: { src: "assets/images/events/event-21.jpg", alt: "Luchador levantando su máscara de campeón entre luces y chisperos" },
+      cover: { src: "assets/images/events/event-21.jpg", alt: "Manos entrelazadas de una pareja, en blanco y negro" },
       images: [
         { src: "assets/images/events/event-01.jpg", alt: "Quinceañera con vestido azul rey y ramo de flores bajo unos arcos" },
         { src: "assets/images/events/event-02.jpg", alt: "Quinceañera con tiara y vestido azul rey posando con las manos en el cabello" },

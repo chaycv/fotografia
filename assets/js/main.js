@@ -12,6 +12,17 @@
     if (!c.cover) c.cover = c.images[0];
     return true;
   });
+  // A photo reused as a cover or in the home selection takes the description
+  // written for it in its gallery, so swapping only "src" keeps the alt correct.
+  var galleryAlt = {};
+  SITE.categories.forEach(function (c) {
+    c.images.forEach(function (im) { if (im.alt) galleryAlt[im.src] = im.alt; });
+  });
+  function withGalleryAlt(im) {
+    return im && galleryAlt[im.src] ? { src: im.src, alt: galleryAlt[im.src], caption: im.caption, focus: im.focus } : im;
+  }
+  SITE.categories.forEach(function (c) { c.cover = withGalleryAlt(c.cover); });
+  SITE.selected = (SITE.selected || []).map(withGalleryAlt);
   var body = document.body;
   // Relative path back to the site root ("" on index.html, "../" inside /pages)
   var ROOT = body.getAttribute("data-root") || "";
