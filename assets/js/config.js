@@ -103,7 +103,14 @@ window.SITE = {
         { src: "assets/images/portraits/portrait-15.jpg", alt: "Mujer de cabello largo con mano sobre el hombro" },
         { src: "assets/images/portraits/portrait-16.jpg", alt: "Mujer de cabello corto con abrigo de pelo blanco sobre fondo vino" },
         { src: "assets/images/portraits/portrait-17.jpg", alt: "Retrato con efecto de movimiento y abrigo de pelo blanco" },
-        { src: "assets/images/portraits/portrait-18.jpg", alt: "Detalle de labios y manos, en blanco y negro" }
+        { src: "assets/images/portraits/portrait-18.jpg", alt: "Detalle de labios y manos, en blanco y negro" },
+        { src: "assets/images/portraits/portrait-19.jpg", alt: "Mujer con lentes, gorro negro y chamarra verde olivo bajo luz violeta" },
+        { src: "assets/images/portraits/portrait-20.jpg", alt: "Primer plano de mujer con lentes y gorro negro sobre fondo de luces violeta" },
+        { src: "assets/images/portraits/portrait-21.jpg", alt: "Mujer con vestido verde sosteniendo globos dorados con el número 20" },
+        { src: "assets/images/portraits/portrait-22.jpg", alt: "Hombre con saco oscuro recargado en un muro, en blanco y negro" },
+        { src: "assets/images/portraits/portrait-23.jpg", alt: "Mujer de cabello largo en movimiento con saco negro de lentejuelas, en blanco y negro" },
+        { src: "assets/images/portraits/portrait-24.jpg", alt: "Mujer pelirroja con saco negro y falda blanca de olanes" },
+        { src: "assets/images/portraits/portrait-25.jpg", alt: "Hombre con camisa negra y pantalón blanco sobre fondo rojo" }
       ]
     },
     {
@@ -200,7 +207,14 @@ window.SITE = {
         { src: "assets/images/editorial/editorial-85.jpg", alt: "Mujer recostada sobre telas blancas rodeada de flores" },
         { src: "assets/images/editorial/editorial-86.jpg", alt: "Mujer sentada entre telas y flores con luz azul lavanda" },
         { src: "assets/images/editorial/editorial-87.jpg", alt: "Mujer con vestido de satín sosteniendo una flor bajo luz azul" },
-        { src: "assets/images/editorial/editorial-88.jpg", alt: "Mujer con vestido blanco en exposición múltiple" }
+        { src: "assets/images/editorial/editorial-88.jpg", alt: "Mujer con vestido blanco en exposición múltiple" },
+        { src: "assets/images/editorial/editorial-89.jpg", alt: "Modelo con vestido rosa metálico con abertura entre telas rosas" },
+        { src: "assets/images/editorial/editorial-90.jpg", alt: "Modelo con vestido rosa metálico posando entre cortinas de tela rosa" },
+        { src: "assets/images/editorial/editorial-91.jpg", alt: "Modelo rubia con ojos cerrados envuelta en telas rosas" },
+        { src: "assets/images/editorial/editorial-92.jpg", alt: "Modelo con corsé blanco y falda de olanes sobre fondo rosa" },
+        { src: "assets/images/editorial/editorial-93.jpg", alt: "Modelo de perfil con corsé blanco y falda de olanes sobre fondo rosa" },
+        { src: "assets/images/editorial/editorial-94.jpg", alt: "Mujer con vestido negro largo y mascada al vuelo sobre fondo oscuro" },
+        { src: "assets/images/editorial/editorial-95.jpg", alt: "Mujer con chaleco y falda sastre con abertura, en blanco y negro" }
       ]
     },
     {
@@ -213,16 +227,39 @@ window.SITE = {
         { src: "assets/images/weddings/wedding-01.jpg", alt: "Manos entrelazadas de una pareja, en blanco y negro" },
         { src: "assets/images/weddings/wedding-02.jpg", alt: "Niña de primera comunión junto a su mamá en un jardín" },
         { src: "assets/images/weddings/wedding-03.jpg", alt: "Niña de primera comunión sonriendo frente a una fuente" },
-        { src: "assets/images/weddings/wedding-04.jpg", alt: "Detalle de vestido blanco, marco dorado y flores" }
+        { src: "assets/images/weddings/wedding-04.jpg", alt: "Detalle de vestido blanco, marco dorado y flores" },
+        { src: "assets/images/weddings/wedding-05.jpg", alt: "Pareja tomada de la mano caminando en un parque" },
+        { src: "assets/images/weddings/wedding-06.jpg", alt: "Niña de primera comunión con vestido blanco frente a una puerta de madera" }
       ]
     },
     {
       id: "events",
       title: "Eventos",
       page: "pages/events.html",
-      description: "Conciertos, conferencias y eventos corporativos cubiertos con discreción y energía.",
-      cover: null,
-      images: []   // Agrega aquí tus fotos de eventos (assets/images/events/)
+      description: "Pasarelas, deportes, espectáculos y celebraciones cubiertos con discreción y energía.",
+      cover: { src: "assets/images/events/event-18.jpg", alt: "Luchador levantando su máscara de campeón entre luces y chisperos" },
+      images: [
+        { src: "assets/images/events/event-01.jpg", alt: "Quinceañera con vestido azul rey y ramo de flores bajo unos arcos" },
+        { src: "assets/images/events/event-02.jpg", alt: "Quinceañera con tiara y vestido azul rey posando con las manos en el cabello" },
+        { src: "assets/images/events/event-03.jpg", alt: "Quinceañera con vestido azul rey sentada en un jardín" },
+        { src: "assets/images/events/event-04.jpg", alt: "Grupo de mujeres con sombreros vaqueros sobre vías de tren" },
+        { src: "assets/images/events/event-05.jpg", alt: "Jugadores de fútbol americano con uniforme azul en el campo junto al árbitro" },
+        { src: "assets/images/events/event-06.jpg", alt: "Línea de golpeo en un partido de fútbol americano" },
+        { src: "assets/images/events/event-07.jpg", alt: "Jugadores de fútbol americano con casco esperando en la banda" },
+        { src: "assets/images/events/event-08.jpg", alt: "Jugadores de fútbol americano en la banda junto al marcador de downs" },
+        { src: "assets/images/events/event-09.jpg", alt: "Corredor de fútbol americano avanzando con el balón entre defensas" },
+        { src: "assets/images/events/event-10.jpg", alt: "Jugador número 87 corriendo con el balón" },
+        { src: "assets/images/events/event-11.jpg", alt: "Jugada de fútbol americano con bloqueos y corredor con el balón" },
+        { src: "assets/images/events/event-12.jpg", alt: "Jugador número 19 con casco blanco en el campo" },
+        { src: "assets/images/events/event-13.jpg", alt: "Retrato de jugador número 19 de fútbol americano" },
+        { src: "assets/images/events/event-14.jpg", alt: "Modelos con ropa de arte urbano en una pasarela con luces" },
+        { src: "assets/images/events/event-15.jpg", alt: "Modelo con atuendo blanco y rojo en pasarela con humo y luces" },
+        { src: "assets/images/events/event-16.jpg", alt: "Modelo con vestido oscuro en pasarela con humo y círculo luminoso" },
+        { src: "assets/images/events/event-17.jpg", alt: "Propuesta de matrimonio entre chisperos de luz" },
+        { src: "assets/images/events/event-18.jpg", alt: "Luchador levantando su máscara de campeón entre luces y chisperos" },
+        { src: "assets/images/events/event-19.jpg", alt: "Modelo con abrigo de plumas negras en pasarela, en blanco y negro" },
+        { src: "assets/images/events/event-20.jpg", alt: "Modelo con alas de plumas frente al público, en blanco y negro" }
+      ]
     }
   ],
 
