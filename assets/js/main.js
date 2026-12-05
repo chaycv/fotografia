@@ -93,6 +93,11 @@
       return '<div class="hero__slide' + (i === 0 ? " is-active" : "") + '">' + img(h, "", i === 0 ? "high" : true) + "</div>";
     }).join("");
     var slides = $$(".hero__slide", hero);
+    // Keep each photo's subject in frame when the screen crops it (phones, tablets).
+    slides.forEach(function (slide, i) {
+      var focus = SITE.hero[i].focus;
+      if (focus) $("img", slide).style.objectPosition = focus;
+    });
     if (slides.length > 1 && !reduceMotion) {
       var current = 0;
       setInterval(function () {

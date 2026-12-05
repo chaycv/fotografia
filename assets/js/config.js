@@ -59,8 +59,10 @@ window.SITE = {
 
   /* ---------- Página de inicio ---------- */
   // Imágenes grandes del inicio (cambian lentamente). Funcionan mejor horizontales.
+  // "focus" = la parte de la foto que debe verse siempre en celulares y tablets
+  // ("horizontal vertical": "0% 50%" = izquierda, "50% 50%" = centro, "100% 50%" = derecha).
   hero: [
-    { src: "assets/images/hero/hero-01.jpg", alt: "Mujer con vestido blanco recostada entre telas y flores" }
+    { src: "assets/images/hero/hero-01.jpg", alt: "Mujer con vestido blanco recostada entre telas y flores", focus: "88% 50%" }
   ],
 
   // Pequeña selección de fotos favoritas en el inicio.
