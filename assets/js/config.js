@@ -249,6 +249,12 @@ window.SITE = {
         { src: "assets/images/events/event-04.jpg", alt: "Grupo de mujeres con sombreros vaqueros sobre vías de tren" },
         { src: "assets/images/events/event-14.jpg", alt: "Modelos con ropa de arte urbano en una pasarela con luces" },
         { src: "assets/images/events/event-16.jpg", alt: "Modelo con vestido oscuro en pasarela con humo y círculo luminoso" },
+        { src: "assets/images/events/event-37.jpg", alt: "Catrina con falda de olanes de colores del arcoíris y corona de flores al aire libre" },
+        { src: "assets/images/events/event-38.jpg", alt: "Catrina con tocado de cempasúchil, rosas y mariposas detrás de un abanico rojo con luces" },
+        { src: "assets/images/events/event-39.jpg", alt: "Catrín con capa floreada y sombrero negro sobre escalinata de piedra, en blanco y negro" },
+        { src: "assets/images/events/event-40.jpg", alt: "Catrín con sombrero vaquero y torso maquillado bajo luces de escenario" },
+        { src: "assets/images/events/event-41.jpg", alt: "Catrina con vestido de lunares y flor en el cabello, en blanco y negro" },
+        { src: "assets/images/events/event-42.jpg", alt: "Catrina con vestido dorado y tocado de flores entre humo amarillo en un escenario" },
         { src: "assets/images/events/event-06.jpg", alt: "Línea de golpeo en un partido de fútbol americano" },
         { src: "assets/images/events/event-08.jpg", alt: "Jugadores de fútbol americano en la banda junto al marcador de downs" }
       ]
