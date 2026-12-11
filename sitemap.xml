@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://isaiascv.com/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>1.0</priority>
     <image:image><image:loc>https://isaiascv.com/assets/images/editorial/editorial-21.jpg</image:loc></image:image>
     <image:image><image:loc>https://isaiascv.com/assets/images/portraits/portrait-04.jpg</image:loc></image:image>
@@ -13,7 +13,7 @@
   </url>
   <url>
     <loc>https://isaiascv.com/pages/portfolio.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.9</priority>
     <image:image><image:loc>https://isaiascv.com/assets/images/portraits/portrait-01.jpg</image:loc></image:image>
     <image:image><image:loc>https://isaiascv.com/assets/images/editorial/editorial-24.jpg</image:loc></image:image>
@@ -21,7 +21,7 @@
   </url>
   <url>
     <loc>https://isaiascv.com/pages/portraits.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.9</priority>
     <image:image><image:loc>https://isaiascv.com/assets/images/portraits/portrait-01.jpg</image:loc></image:image>
     <image:image><image:loc>https://isaiascv.com/assets/images/portraits/portrait-02.jpg</image:loc></image:image>
@@ -51,7 +51,7 @@
   </url>
   <url>
     <loc>https://isaiascv.com/pages/editorial.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.9</priority>
     <image:image><image:loc>https://isaiascv.com/assets/images/editorial/editorial-01.jpg</image:loc></image:image>
     <image:image><image:loc>https://isaiascv.com/assets/images/editorial/editorial-02.jpg</image:loc></image:image>
@@ -159,11 +159,21 @@
   </url>
   <url>
     <loc>https://isaiascv.com/pages/events.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.9</priority>
     <image:image><image:loc>https://isaiascv.com/assets/images/events/event-01.jpg</image:loc></image:image>
     <image:image><image:loc>https://isaiascv.com/assets/images/events/event-03.jpg</image:loc></image:image>
     <image:image><image:loc>https://isaiascv.com/assets/images/events/event-21.jpg</image:loc></image:image>
+    <image:image><image:loc>https://isaiascv.com/assets/images/events/event-27.jpg</image:loc></image:image>
+    <image:image><image:loc>https://isaiascv.com/assets/images/events/event-28.jpg</image:loc></image:image>
+    <image:image><image:loc>https://isaiascv.com/assets/images/events/event-29.jpg</image:loc></image:image>
+    <image:image><image:loc>https://isaiascv.com/assets/images/events/event-30.jpg</image:loc></image:image>
+    <image:image><image:loc>https://isaiascv.com/assets/images/events/event-31.jpg</image:loc></image:image>
+    <image:image><image:loc>https://isaiascv.com/assets/images/events/event-32.jpg</image:loc></image:image>
+    <image:image><image:loc>https://isaiascv.com/assets/images/events/event-33.jpg</image:loc></image:image>
+    <image:image><image:loc>https://isaiascv.com/assets/images/events/event-34.jpg</image:loc></image:image>
+    <image:image><image:loc>https://isaiascv.com/assets/images/events/event-35.jpg</image:loc></image:image>
+    <image:image><image:loc>https://isaiascv.com/assets/images/events/event-36.jpg</image:loc></image:image>
     <image:image><image:loc>https://isaiascv.com/assets/images/events/event-22.jpg</image:loc></image:image>
     <image:image><image:loc>https://isaiascv.com/assets/images/events/event-23.jpg</image:loc></image:image>
     <image:image><image:loc>https://isaiascv.com/assets/images/events/event-24.jpg</image:loc></image:image>
@@ -174,18 +184,16 @@
     <image:image><image:loc>https://isaiascv.com/assets/images/events/event-16.jpg</image:loc></image:image>
     <image:image><image:loc>https://isaiascv.com/assets/images/events/event-06.jpg</image:loc></image:image>
     <image:image><image:loc>https://isaiascv.com/assets/images/events/event-08.jpg</image:loc></image:image>
-    <image:image><image:loc>https://isaiascv.com/assets/images/events/event-09.jpg</image:loc></image:image>
-    <image:image><image:loc>https://isaiascv.com/assets/images/events/event-10.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://isaiascv.com/pages/about.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.7</priority>
     <image:image><image:loc>https://isaiascv.com/assets/images/about/photographer.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://isaiascv.com/pages/contact.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
 </urlset>

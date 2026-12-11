@@ -231,6 +231,16 @@ window.SITE = {
         { src: "assets/images/events/event-01.jpg", alt: "Quinceañera con vestido azul rey y ramo de flores bajo unos arcos" },
         { src: "assets/images/events/event-03.jpg", alt: "Quinceañera con vestido azul rey sentada en un jardín" },
         { src: "assets/images/events/event-21.jpg", alt: "Manos entrelazadas de una pareja, en blanco y negro" },
+        { src: "assets/images/events/event-27.jpg", alt: "Novia con vestido de encaje y ramo bajando una escalera de madera" },
+        { src: "assets/images/events/event-28.jpg", alt: "Novio tendiendo la mano a la novia que baja por una escalera de madera" },
+        { src: "assets/images/events/event-29.jpg", alt: "Novios subiendo juntos una escalera de madera con el ramo en la mano" },
+        { src: "assets/images/events/event-30.jpg", alt: "Novio abrazando a la novia por la espalda en una escalera de madera" },
+        { src: "assets/images/events/event-31.jpg", alt: "Novio abrazando a la novia junto a un barandal de madera y una ventana en arco" },
+        { src: "assets/images/events/event-32.jpg", alt: "Novia con velo largo y ramo de flores en un jardín, en blanco y negro" },
+        { src: "assets/images/events/event-33.jpg", alt: "Novio besando la mejilla de la novia frente a un muro de enredadera, en blanco y negro" },
+        { src: "assets/images/events/event-34.jpg", alt: "Novios abrazados frente a un muro de enredadera con el velo al viento, en blanco y negro" },
+        { src: "assets/images/events/event-35.jpg", alt: "Novios besándose y levantando el ramo frente a una puerta en arco, en blanco y negro" },
+        { src: "assets/images/events/event-36.jpg", alt: "Novia mirando a cámara abrazada al novio en un pasillo con barandales de hierro, en blanco y negro" },
         { src: "assets/images/events/event-22.jpg", alt: "Niña de primera comunión junto a su mamá en un jardín" },
         { src: "assets/images/events/event-23.jpg", alt: "Niña de primera comunión sonriendo frente a una fuente" },
         { src: "assets/images/events/event-24.jpg", alt: "Detalle de vestido blanco, marco dorado y flores" },
@@ -240,9 +250,7 @@ window.SITE = {
         { src: "assets/images/events/event-14.jpg", alt: "Modelos con ropa de arte urbano en una pasarela con luces" },
         { src: "assets/images/events/event-16.jpg", alt: "Modelo con vestido oscuro en pasarela con humo y círculo luminoso" },
         { src: "assets/images/events/event-06.jpg", alt: "Línea de golpeo en un partido de fútbol americano" },
-        { src: "assets/images/events/event-08.jpg", alt: "Jugadores de fútbol americano en la banda junto al marcador de downs" },
-        { src: "assets/images/events/event-09.jpg", alt: "Corredor de fútbol americano avanzando con el balón entre defensas" },
-        { src: "assets/images/events/event-10.jpg", alt: "Jugador número 87 corriendo con el balón" }
+        { src: "assets/images/events/event-08.jpg", alt: "Jugadores de fútbol americano en la banda junto al marcador de downs" }
       ]
     }
   ],
