@@ -63,8 +63,8 @@ window.SITE = {
   // "label" es el texto bajo la foto. La descripción (alt) se toma de la galería.
   hero: [
     { src: "assets/images/portraits/portrait-03.jpg", label: "Retratos", page: "pages/portraits.html" },
-    { src: "assets/images/editorial/editorial-51.jpg", label: "Editorial y moda", page: "pages/editorial.html" },
-    { src: "assets/images/events/event-01.jpg", label: "XV años y bodas", page: "pages/events.html" }
+    { src: "assets/images/editorial/editorial-55.jpg", label: "Editorial y moda", page: "pages/editorial.html" },
+    { src: "assets/images/events/event-35.jpg", label: "XV años y bodas", page: "pages/events.html" }
   ],
 
   // Pequeña selección de fotos favoritas en el inicio.
