@@ -85,6 +85,16 @@
     fab.title = "Escríbeme por WhatsApp";
     fab.innerHTML = '<i class="bi bi-whatsapp" aria-hidden="true"></i>';
     document.body.appendChild(fab);
+    // Hide the floating button while a page's own WhatsApp button is on screen (e.g. the home hero)
+    var inline = $$(".btn-wa");
+    if (inline.length && "IntersectionObserver" in window) {
+      var seen = new Set();
+      var waIO = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { if (e.isIntersecting) seen.add(e.target); else seen.delete(e.target); });
+        fab.classList.toggle("is-hidden", seen.size > 0);
+      });
+      inline.forEach(function (el) { waIO.observe(el); });
+    }
   }
 
   /* ---------- Fill text & links from config ---------- */
@@ -122,6 +132,24 @@
     var onScroll = function () { header.classList.toggle("is-scrolled", window.scrollY > 40); };
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
+  }
+
+  /* ---------- Home hero: three large photos, each opening its gallery ---------- */
+  var hero = $("[data-hero]");
+  if (hero && SITE.hero && SITE.hero.length) {
+    hero.innerHTML = SITE.hero.map(withGalleryAlt).map(function (im, i) {
+      var page = SITE.hero[i].page, label = SITE.hero[i].label || "";
+      return '<a class="hero__frame" href="' + esc(url(page)) + '" style="--i:' + i + '">' +
+        '<span class="hero__media">' +
+        img(im, "hero__img", i === 0 ? "high" : true, "(max-width: 767.98px) 80vw, 33vw") + "</span>" +
+        '<span class="hero__label">' + esc(label) + ' <span aria-hidden="true">→</span></span></a>';
+    }).join("");
+    // Each frame opens once its photo has loaded, so the reveal never shows an empty box
+    $$(".hero__frame", hero).forEach(function (frame) {
+      var im = $("img", frame);
+      var open = function () { frame.classList.add("is-in"); };
+      if (im.complete) open(); else { im.addEventListener("load", open); im.addEventListener("error", open); }
+    });
   }
 
   /* ---------- Selected frames (home) ---------- */

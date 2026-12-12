@@ -59,13 +59,24 @@ window.SITE = {
 
   /* ---------- Página de inicio ---------- */
 
+  // Primera pantalla del inicio: tres fotos grandes, cada una enlaza a su galería.
+  // "label" es el texto bajo la foto. La descripción (alt) se toma de la galería.
+  hero: [
+    { src: "assets/images/portraits/portrait-13.jpg", label: "Retratos", page: "pages/portraits.html" },
+    { src: "assets/images/editorial/editorial-100.jpg", label: "Editorial y moda", page: "pages/editorial.html" },
+    { src: "assets/images/events/event-01.jpg", label: "XV años y bodas", page: "pages/events.html" }
+  ],
+
   // Pequeña selección de fotos favoritas en el inicio.
   selected: [
     { src: "assets/images/editorial/editorial-21.jpg", alt: "Mujer recostada en un sillón mirando a cámara" },
+    { src: "assets/images/events/event-46.jpg", alt: "Novio abrazando a la novia que sostiene un ramo de rosas blancas junto a un barandal" },
     { src: "assets/images/portraits/portrait-04.jpg", alt: "Mujer con chamarra de piel y bolso rojo" },
     { src: "assets/images/editorial/editorial-55.jpg", alt: "Modelo con vestido rojo recostada en el piso del estudio" },
+    { src: "assets/images/events/event-03.jpg", alt: "Quinceañera con vestido azul rey sentada en un jardín" },
     { src: "assets/images/editorial/editorial-80.jpg", alt: "Mujer sentada dentro de un marco dorado decorado con flores" },
     { src: "assets/images/editorial/editorial-98.jpg", alt: "Modelo recostada con brazalete plateado y manos en el rostro, en blanco y negro" },
+    { src: "assets/images/events/event-33.jpg", alt: "Novio besando la mejilla de la novia frente a un muro de enredadera, en blanco y negro" },
     { src: "assets/images/portraits/portrait-25.jpg", alt: "Hombre con camisa negra y pantalón blanco sobre fondo rojo" }
   ],
 

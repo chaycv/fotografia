@@ -202,6 +202,111 @@ img.is-loaded { opacity: 1; }
 }
 .section-title { font-size: clamp(2.4rem, 5vw, 4.4rem); margin: 0.6rem 0 0; }
 
+/* ---------- Home hero: three photos first, then the headline ---------- */
+.hero { padding-top: clamp(0.75rem, 1.6vw, 1.5rem); }
+.hero__frames {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(0.75rem, 1.6vw, 1.5rem);   /* same gap as the galleries */
+}
+.hero__frame { display: block; }
+.hero__frame:hover { opacity: 1; }
+.hero__media {
+  display: block;
+  overflow: hidden;
+  background: #e7e3dc;
+  /* photos fill the first screen, leaving room for the headline below */
+  height: clamp(20rem, calc(100svh - var(--header-h) - 19.5rem), 46rem);
+}
+.hero__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 30%;
+  transition: transform 1.4s var(--ease);
+}
+.hero__frame:hover .hero__img { transform: scale(1.03); }
+.hero__label {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  padding-top: 0.9rem;
+  font-family: var(--serif);
+  font-size: 1.35rem;
+  line-height: 1.2;
+}
+.hero__label span { font-family: var(--sans); font-size: 0.9rem; transition: transform 0.4s var(--ease); }
+.hero__frame:hover .hero__label span { transform: translateX(6px); }
+
+/* Entrance: each photo opens upward once loaded, one after another */
+.js .hero__media { clip-path: inset(100% 0 0 0); transition: clip-path 1.3s var(--ease) calc(var(--i) * 110ms); }
+.js .hero__media .hero__img { transform: scale(1.08); transition: transform 1.6s var(--ease) calc(var(--i) * 110ms); }
+.js .hero__frame.is-in .hero__media { clip-path: inset(0 0 0 0); }
+.js .hero__frame.is-in .hero__img { transform: none; }
+.js .hero__frame.is-in:hover .hero__img { transform: scale(1.03); transition-delay: 0s; transition-duration: 1.4s; }
+
+.hero__intro {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 2rem 3rem;
+  padding-top: clamp(1.75rem, 3vw, 2.75rem);
+}
+.hero__title {
+  font-size: clamp(2.3rem, 3.7vw, 3.75rem);
+  line-height: 1;
+  max-width: 22ch;
+  margin: 0;
+  text-wrap: balance;
+}
+.hero__sub { color: var(--muted); max-width: 34rem; margin: 1.1rem 0 0; }
+.hero__actions { display: flex; align-items: center; gap: 1.5rem 2.25rem; flex-shrink: 0; padding-bottom: 0.35rem; }
+
+.btn-wa {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+  min-height: 3rem;
+  padding: 0.9rem 1.5rem;
+  background: var(--ink);
+  color: var(--bg);
+  font-size: 0.8rem;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  transition: background-color 0.3s ease;
+}
+.btn-wa:hover { opacity: 1; color: var(--bg); background: #36332f; }
+.btn-wa:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.btn-wa__icon { width: 1.1rem; height: 1.1rem; flex-shrink: 0; }
+
+.intro { padding-top: clamp(4rem, 8vw, 7rem); }
+
+@media (max-width: 991.98px) {
+  .hero__intro { flex-direction: column; align-items: flex-start; }
+}
+@media (max-width: 767.98px) {
+  /* Phones: the three photos become a swipeable strip; the next one peeks in */
+  .hero__frames {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: var(--gutter);
+    scrollbar-width: none;
+    overscroll-behavior-x: contain;
+  }
+  .hero__frames::-webkit-scrollbar { display: none; }
+  .hero__frame { flex: 0 0 80%; scroll-snap-align: start; }
+  .hero__media { height: min(62svh, 34rem); }
+  .hero__actions { flex-direction: column; align-items: stretch; width: 100%; }
+  .hero__actions .link-arrow { align-self: flex-start; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .js .hero__media { clip-path: none; }
+  .js .hero__media .hero__img { transform: none; }
+}
+
 /* ---------- Category covers (portfolio list) ---------- */
 .project__media, .gallery__btn, .media-frame { overflow: hidden; margin: 0; background: #e7e3dc; }
 .project__media img {
@@ -438,6 +543,7 @@ img.is-loaded { opacity: 1; }
 .wa-fab:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 .wa-fab .bi { line-height: 1; }
 html.no-scroll .wa-fab { display: none; }   /* hidden while a photo is open */
+.wa-fab.is-hidden { opacity: 0; transform: scale(0.8); pointer-events: none; visibility: hidden; transition: opacity 0.25s ease, transform 0.25s var(--ease), visibility 0s linear 0.25s; }
 
 @media (max-width: 575.98px) {
   .gallery { column-count: 1; }
