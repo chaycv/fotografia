@@ -17,11 +17,13 @@ photographer-portfolio/
 │   ├── about.html             Sobre mí, servicios y proceso
 │   └── contact.html           WhatsApp, teléfono, Instagram, dirección
 ├── robots.txt / sitemap.xml  SEO (ver "SEO" abajo)
+├── scripts/preparar-fotos.js   Miniaturas, medidas y sitemap (ejecutar al cambiar fotos)
 ├── scripts/generar-sitemap.js  Regenera sitemap.xml
 ├── assets/
 │   ├── css/style.css          Estilos (colores y tipografías al inicio)
 │   ├── js/config.js           ★ TU CONTENIDO: nombre, contacto, proceso, fotos
 │   ├── js/main.js             Galería, visor, menú (no hace falta editarlo)
+│   ├── js/fotos.js            Medidas de las fotos (generado, no editar)
 │   └── images/
 │       ├── portraits/  editorial/  events/
 │       ├── about/             Foto de "Sobre mí" y foto de detalle
@@ -62,6 +64,13 @@ La biografía y la lista de servicios se editan directamente en `pages/about.htm
    ```
    `alt` describe la foto para Google y lectores de pantalla. Opcional: `caption: "…"` muestra un pie de foto.
 4. El orden de la lista es el orden en la página. Puedes mezclar fotos verticales y horizontales.
+5. Prepara las fotos para la web (miniaturas, medidas y sitemap):
+   ```
+   node scripts/preparar-fotos.js
+   ```
+   Crea versiones chicas en `thumbs/` (600 y 1100 px) que usan las galerías; el visor abre la foto completa.
+   También guarda las medidas de cada foto en `assets/js/fotos.js` (no lo edites a mano), para que la página
+   reserve su espacio y descargue las fotos poco a poco mientras el visitante baja.
 
 Usa nombres en minúsculas, sin espacios ni acentos (`evento-01.jpg`, no `Evento 01.JPG`).
 
@@ -93,11 +102,7 @@ El sitio está preparado para el dominio **https://isaiascv.com**:
   (bloque `application/ld+json`). Si cambias teléfono o dirección en `config.js`, cámbialos también ahí.
 - `robots.txt` y `sitemap.xml` en la raíz. El sitemap incluye todas las fotos para Google Imágenes.
 
-**Cuando agregues fotos**, regenera el sitemap y súbelo:
-
-```
-node scripts/generar-sitemap.js
-```
+**Cuando agregues fotos**, `node scripts/preparar-fotos.js` regenera también el sitemap.
 
 **Si cambias de dominio**, busca y reemplaza `https://isaiascv.com` en todos los archivos.
 

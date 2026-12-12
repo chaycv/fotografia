@@ -41,8 +41,24 @@
   function category(id) {
     return (SITE.categories || []).filter(function (c) { return c.id === id; })[0];
   }
-  function img(image, cls, eager) {
-    return '<img src="' + esc(url(image.src)) + '" alt="' + esc(image.alt) + '"' +
+  // Image sizes and thumbnail widths, written by scripts/preparar-fotos.js
+  var FOTOS = window.FOTOS || { widths: [], sizes: {} };
+  // Gallery columns: 3 on desktop, 2 on tablets, 1 on phones (see .gallery in style.css)
+  var GALLERY_SIZES = "(max-width: 575.98px) 100vw, (max-width: 991.98px) 50vw, 33vw";
+  function img(image, cls, eager, sizes) {
+    var dims = FOTOS.sizes[image.src], extra = "";
+    if (dims) {
+      // width/height reserve the photo's space, so lazy loading only fetches what is near the screen
+      extra = ' width="' + dims[0] + '" height="' + dims[1] + '"';
+      var base = image.src.replace(/([^/]+)\.jpe?g$/i, "thumbs/$1-");
+      var set = FOTOS.widths.filter(function (w) { return w < dims[0]; })
+        .map(function (w) { return esc(url(base + w + ".jpg")) + " " + w + "w"; });
+      if (set.length) {
+        set.push(esc(url(image.src)) + " " + dims[0] + "w");
+        extra += ' srcset="' + set.join(", ") + '" sizes="' + (sizes || "100vw") + '"';
+      }
+    }
+    return '<img src="' + esc(url(image.src)) + '" alt="' + esc(image.alt) + '"' + extra +
       (cls ? ' class="' + cls + '"' : "") +
       (eager === "high" ? ' fetchpriority="high"' : eager ? "" : ' loading="lazy"') + ' decoding="async">';
   }
@@ -121,7 +137,7 @@
     var titleTag = index.getAttribute("data-heading") === "h3" ? "h3" : "h2";
     index.innerHTML = (SITE.categories || []).map(function (c, i) {
       return '<article class="project reveal">' +
-        '<a class="project__media" href="' + esc(url(c.page)) + '" tabindex="-1" aria-hidden="true">' + img(c.cover) + "</a>" +
+        '<a class="project__media" href="' + esc(url(c.page)) + '" tabindex="-1" aria-hidden="true">' + img(c.cover, null, false, "(max-width: 991.98px) 100vw, 58vw") + "</a>" +
         '<div class="project__text">' +
         '<span class="index">' + pad(i + 1) + " / " + pad(SITE.categories.length) + "</span>" +
         '<' + titleTag + ' class="project__title"><a href="' + esc(url(c.page)) + '">' + esc(c.title) + "</a></" + titleTag + ">" +
@@ -163,15 +179,17 @@
   /* ---------- About images ---------- */
   $$("[data-about-image]").forEach(function (el) {
     var key = el.getAttribute("data-about-image");
-    if (SITE.about && SITE.about[key]) el.innerHTML = img(SITE.about[key]);
+    if (SITE.about && SITE.about[key]) el.innerHTML = img(SITE.about[key], null, false, "(max-width: 991.98px) 100vw, 50vw");
   });
 
   /* ---------- Gallery ---------- */
   function renderGallery(container, images, group) {
+    var sizes = container.classList.contains("gallery--selected")
+      ? "(max-width: 991.98px) 50vw, 33vw" : GALLERY_SIZES;
     container.innerHTML = images.map(function (im, i) {
       return '<figure class="gallery__item reveal">' +
         '<button type="button" class="gallery__btn" data-lightbox="' + esc(group) + '" data-index="' + i + '" ' +
-        'aria-label="Abrir imagen ' + (i + 1) + ": " + esc(im.alt) + '">' + img(im) + "</button>" +
+        'aria-label="Abrir imagen ' + (i + 1) + ": " + esc(im.alt) + '">' + img(im, null, false, sizes) + "</button>" +
         (im.caption ? "<figcaption>" + esc(im.caption) + "</figcaption>" : "") +
         "</figure>";
     }).join("");
