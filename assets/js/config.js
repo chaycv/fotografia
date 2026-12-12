@@ -62,8 +62,8 @@ window.SITE = {
   // Primera pantalla del inicio: tres fotos grandes, cada una enlaza a su galería.
   // "label" es el texto bajo la foto. La descripción (alt) se toma de la galería.
   hero: [
-    { src: "assets/images/portraits/portrait-13.jpg", label: "Retratos", page: "pages/portraits.html" },
-    { src: "assets/images/editorial/editorial-100.jpg", label: "Editorial y moda", page: "pages/editorial.html" },
+    { src: "assets/images/portraits/portrait-03.jpg", label: "Retratos", page: "pages/portraits.html" },
+    { src: "assets/images/editorial/editorial-51.jpg", label: "Editorial y moda", page: "pages/editorial.html" },
     { src: "assets/images/events/event-01.jpg", label: "XV años y bodas", page: "pages/events.html" }
   ],
 
