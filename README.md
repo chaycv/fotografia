@@ -11,7 +11,7 @@ photographer-portfolio/
 ├── pages/
 │   ├── portfolio.html         Resumen de todas las categorías
 │   ├── portraits.html         Galería: Retratos
-│   ├── editorial.html         Galería: Editorial / Moda
+│   ├── editorial.html         Galería: Editorial y moda
 │   ├── events.html            Galería: Eventos (bodas, XV años, bautizos, pasarelas, deportes)
 │   ├── weddings.html          Redirige a events.html (enlaces antiguos)
 │   ├── about.html             Sobre mí, servicios y proceso

@@ -17,11 +17,11 @@ window.SITE = {
   name: "Isaias Carrera Ventura",
   role: "Fotografía profesional",
   location: "Aguascalientes, Ags.",
-  tagline: "Eventos, retrato, sesiones de estudio y fotografía de producto. Imágenes claras, bien iluminadas y con composición cuidada.",
+  tagline: "Una selección de retratos, moda, XV años y bodas.",
 
   /* Texto corto de la página de inicio */
   intro:
-    "Soy fotógrafo con experiencia en eventos, retrato, sesiones de estudio y fotografía de producto. Me enfoco en entregar imágenes claras, bien iluminadas y con composición cuidada, cumpliendo tiempos y objetivos definidos.",
+    "Me enfoco en entregar imágenes claras, bien iluminadas y con composición cuidada, cumpliendo los tiempos y objetivos acordados en cada proyecto.",
 
   /* ---------- Contacto ---------- */
   email: "",                               // ej. "hola@tudominio.com" (vacío = se oculta)
@@ -85,12 +85,18 @@ window.SITE = {
      "id" debe coincidir con el atributo data-category de esa página.
      "cover" es la imagen de portada en el inicio y en el portafolio.
      Una categoría con "images: []" se oculta del sitio hasta que agregues fotos. */
+  // En cada categoría:
+  //   cta: frase de la invitación a escribir que aparece al final de su galería.
+  //   whatsappMessage: mensaje con el que se abre WhatsApp desde esa galería
+  //   (si falta, se usa el whatsappMessage general de arriba).
   categories: [
     {
       id: "portraits",
       title: "Retratos",
       page: "pages/portraits.html",
       description: "Retratos personales y profesionales, en estudio o en locación, con luz y composición cuidadas.",
+      cta: "¿Quieres una sesión de retrato?",
+      whatsappMessage: "Hola Isaias, vi tu galería de retratos y me gustaría cotizar una sesión.",
       cover: { src: "assets/images/portraits/portrait-01.jpg", alt: "Mujer con sombrero vaquero negro y labios rojos" },
       images: [
         { src: "assets/images/portraits/portrait-01.jpg", alt: "Mujer con sombrero vaquero negro y labios rojos" },
@@ -122,9 +128,11 @@ window.SITE = {
     },
     {
       id: "editorial",
-      title: "Editorial / Moda",
+      title: "Editorial y moda",
       page: "pages/editorial.html",
       description: "Historias de moda, catálogos y campañas para marcas, con una estética cuidada y consistente.",
+      cta: "¿Tienes una campaña, un catálogo o un proyecto de moda?",
+      whatsappMessage: "Hola Isaias, vi tu galería de editorial y moda y me gustaría cotizar un proyecto.",
       cover: { src: "assets/images/editorial/editorial-24.jpg", alt: "Primer plano de una mujer recostada, en blanco y negro" },
       images: [
         { src: "assets/images/editorial/editorial-01.jpg", alt: "Mujer con vestido negro posando en estudio, en blanco y negro" },
@@ -237,6 +245,8 @@ window.SITE = {
       title: "Eventos",
       page: "pages/events.html",
       description: "Bodas, XV años, bautizos, primeras comuniones, pasarelas, espectáculos y eventos deportivos, cuidando los momentos clave, la luz y cada detalle.",
+      cta: "¿Planeas tus XV años, tu boda o un evento?",
+      whatsappMessage: "Hola Isaias, vi tu galería de eventos y me gustaría cotizar mi evento (XV años, boda u otro). La fecha es: ",
       cover: { src: "assets/images/events/event-21.jpg", alt: "Manos entrelazadas de una pareja, en blanco y negro" },
       images: [
         { src: "assets/images/events/event-01.jpg", alt: "Quinceañera con vestido azul rey y ramo de flores bajo unos arcos" },

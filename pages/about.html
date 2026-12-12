@@ -86,9 +86,12 @@
         <a href="../pages/about.html" aria-current="page">Sobre mí</a>
         <a href="../pages/contact.html">Contacto</a>
       </nav>
-      <div class="d-flex gap-4 eyebrow">
+      <a class="btn-wa menu-wa" data-link="whatsapp" href="#">
+        <svg class="btn-wa__icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M13.6 2.33A7.86 7.86 0 0 0 8 0a7.94 7.94 0 0 0-6.88 11.9L0 16l4.2-1.1A7.92 7.92 0 0 0 8 15.86h.01A7.94 7.94 0 0 0 13.6 2.33ZM8 14.52a6.6 6.6 0 0 1-3.36-.92l-.24-.14-2.5.65.67-2.43-.16-.25a6.6 6.6 0 1 1 5.6 3.09Zm3.62-4.94c-.2-.1-1.17-.58-1.35-.64-.18-.07-.31-.1-.45.1-.13.2-.51.64-.63.78-.11.13-.23.15-.43.05a5.4 5.4 0 0 1-2.69-2.35c-.2-.35.2-.32.58-1.08.07-.13.03-.25-.02-.35-.05-.1-.45-1.08-.61-1.48-.16-.39-.33-.33-.45-.34h-.39a.74.74 0 0 0-.53.25 2.24 2.24 0 0 0-.7 1.66 3.9 3.9 0 0 0 .82 2.06 8.9 8.9 0 0 0 3.41 3.01c1.27.55 1.77.6 2.4.5.39-.06 1.17-.48 1.34-.94.16-.46.16-.86.11-.94-.05-.08-.18-.13-.38-.23Z"/></svg>
+        Escríbeme por WhatsApp
+      </a>
+      <div class="menu-links eyebrow">
         <a data-link="instagram" href="#">Instagram</a>
-        <a data-link="whatsapp" href="#">WhatsApp</a>
         <a data-link="email" href="#">Email</a>
       </div>
     </div>
@@ -114,8 +117,9 @@
 
           <h2 class="section-title mt-5 pt-4 mb-4" style="font-size:2.4rem">Servicios</h2>
           <ul class="services list-unstyled mb-0">
-            <li>Eventos <span>Sociales y corporativos</span></li>
-            <li>Retrato <span>Personal y profesional</span></li>
+            <li><a href="portraits.html">Retratos</a> <span>Personal y profesional</span></li>
+            <li><a href="editorial.html">Editorial y moda</a> <span>Catálogos y campañas</span></li>
+            <li><a href="events.html">Eventos</a> <span>XV años, bodas y comuniones</span></li>
             <li>Sesiones de estudio <span>Iluminación controlada</span></li>
             <li>Fotografía de producto <span>Uso comercial</span></li>
           </ul>
@@ -136,7 +140,13 @@
 
     <section class="section cta wrap reveal">
       <h2 class="section-title mb-5">Hablemos de tu <em>próximo</em> proyecto.</h2>
-      <a class="link-arrow" href="../pages/contact.html">Contáctame <span aria-hidden="true">→</span></a>
+      <div class="cta__actions">
+        <a class="btn-wa" data-link="whatsapp" href="../pages/contact.html">
+          <svg class="btn-wa__icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M13.6 2.33A7.86 7.86 0 0 0 8 0a7.94 7.94 0 0 0-6.88 11.9L0 16l4.2-1.1A7.92 7.92 0 0 0 8 15.86h.01A7.94 7.94 0 0 0 13.6 2.33ZM8 14.52a6.6 6.6 0 0 1-3.36-.92l-.24-.14-2.5.65.67-2.43-.16-.25a6.6 6.6 0 1 1 5.6 3.09Zm3.62-4.94c-.2-.1-1.17-.58-1.35-.64-.18-.07-.31-.1-.45.1-.13.2-.51.64-.63.78-.11.13-.23.15-.43.05a5.4 5.4 0 0 1-2.69-2.35c-.2-.35.2-.32.58-1.08.07-.13.03-.25-.02-.35-.05-.1-.45-1.08-.61-1.48-.16-.39-.33-.33-.45-.34h-.39a.74.74 0 0 0-.53.25 2.24 2.24 0 0 0-.7 1.66 3.9 3.9 0 0 0 .82 2.06 8.9 8.9 0 0 0 3.41 3.01c1.27.55 1.77.6 2.4.5.39-.06 1.17-.48 1.34-.94.16-.46.16-.86.11-.94-.05-.08-.18-.13-.38-.23Z"/></svg>
+          Escríbeme por WhatsApp
+        </a>
+        <a class="link-arrow" href="../pages/contact.html">Otras formas de contacto <span aria-hidden="true">→</span></a>
+      </div>
     </section>
   </main>
 
