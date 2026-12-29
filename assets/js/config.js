@@ -57,6 +57,41 @@ window.SITE = {
     }
   ],
 
+  /* ---------- Reseñas (inicio) ---------- */
+  // Texto copiado de las reseñas de Google Maps. Para cambiar cuáles se muestran,
+  // edita la lista "items". "rating" y "count" se actualizan a mano.
+  reviews: {
+    rating: "5.0",
+    count: 37,
+    url: "https://www.google.com/maps/place/Isaias+Fotograf%C3%ADa/@21.8770128,-102.2913893,17z/data=!4m8!3m7!1s0x8429ef8d13ff8b19:0x970cd87576855abe!8m2!3d21.8770128!4d-102.2913893!9m1!1b1!16s%2Fg%2F11mz8h4pvc",
+    items: [
+      {
+        name: "Jazmín H.",
+        text: "Es uno de los mejores fotógrafos de Aguascalientes. El ambiente es increíble, te hace sentir en confianza y te dirige mucho a la hora de posar. Y sus resultados son increíbles."
+      },
+      {
+        name: "Esmeralda C.",
+        text: "Desde el inicio me hizo súper en confianza y me guió en todo momento; eso se nota en las fotos. Si quieren fotos que de verdad valgan la pena, él es la mejor opción."
+      },
+      {
+        name: "Cinthia R.",
+        text: "Su trabajo es increíble y te transmite confianza desde el primer momento. Gracias por plasmar mi boda y revelación en tan bellas fotografías."
+      },
+      {
+        name: "Lisette B.",
+        text: "El mejor. Mi primera sesión sintiéndome cómoda, muy bueno dando indicaciones de las poses. Excelente servicio."
+      },
+      {
+        name: "María Guadalupe L.",
+        text: "Es un fotógrafo mega talentoso y creativo, se adapta a la idea y temática que tengas en mente y, sobre todo, te hace sentir muy cómoda durante el proceso."
+      },
+      {
+        name: "Anlly S.",
+        text: "Excelente dirección de poses, y las fotos ni se digan. Hace un trabajo espectacular. Quedé mega satisfecha; voy a volver sin duda."
+      }
+    ]
+  },
+
   /* ---------- Página de inicio ---------- */
 
   // Primera pantalla del inicio: tres fotos grandes, cada una enlaza a su galería.

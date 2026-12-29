@@ -203,6 +203,27 @@
       <ol class="process" data-process></ol>
     </section>
 
+    <section class="section wrap pt-0" aria-labelledby="reviews-title">
+      <hr class="hairline mb-5">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title" id="reviews-title">Reseñas</h2>
+        </div>
+        <a class="link-arrow" data-reviews-summary target="_blank" rel="noopener" href="#">Reseñas en Google <span aria-hidden="true">→</span></a>
+      </div>
+      <!-- Las reseñas se editan en assets/js/config.js → reviews -->
+      <div class="reviews-carousel reveal" data-reviews-carousel>
+        <div class="reviews-track" data-reviews tabindex="0" role="region" aria-roledescription="carrusel" aria-label="Reseñas de clientes"></div>
+        <div class="reviews-nav">
+          <span class="index" data-reviews-count aria-live="polite"></span>
+          <div class="reviews-nav__buttons">
+            <button type="button" class="reviews-btn" data-reviews-prev aria-label="Reseña anterior">←</button>
+            <button type="button" class="reviews-btn" data-reviews-next aria-label="Reseña siguiente">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="section cta wrap reveal">
       <h2 class="section-title mb-5">Hablemos de tu <em>próximo</em> proyecto.</h2>
       <div class="cta__actions">

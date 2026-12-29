@@ -134,6 +134,62 @@
     }).join("");
   });
 
+  /* ---------- Reviews (home) ---------- */
+  var reviews = SITE.reviews || {};
+  $$("[data-reviews]").forEach(function (el) {
+    var items = reviews.items || [];
+    if (!items.length) { var sec = el.closest("section"); if (sec) sec.hidden = true; return; }
+    el.innerHTML = items.map(function (r, i) {
+      return '<figure class="review" aria-label="' + (i + 1) + " de " + items.length + '"><blockquote><p>' + esc(r.text) + "</p></blockquote>" +
+        '<figcaption class="eyebrow">' + esc(r.name) + "</figcaption></figure>";
+    }).join("");
+
+    // Carousel: native horizontal scroll with snap; buttons move one slide
+    var root = el.closest("[data-reviews-carousel]");
+    if (!root) return;
+    var prev = $("[data-reviews-prev]", root), next = $("[data-reviews-next]", root), count = $("[data-reviews-count]", root);
+    var idx = 0, target = null;
+    var update = function () {
+      if (count) count.textContent = pad(idx + 1) + " / " + pad(items.length);
+      if (prev) prev.disabled = idx <= 0;
+      if (next) next.disabled = idx >= items.length - 1;
+    };
+    var go = function (dir) {
+      idx = Math.max(0, Math.min(items.length - 1, idx + dir));
+      target = idx;   // while our own scroll runs, the counter keeps this value
+      update();
+      el.scrollTo({ left: idx * el.clientWidth, behavior: reduceMotion ? "auto" : "smooth" });
+    };
+    if (prev) prev.addEventListener("click", function () { go(-1); });
+    if (next) next.addEventListener("click", function () { go(1); });
+    el.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowLeft") { e.preventDefault(); go(-1); }
+      if (e.key === "ArrowRight") { e.preventDefault(); go(1); }
+    });
+    // When any scroll finishes (buttons, swipe, trackpad), read the slide from the position
+    var settle = function () {
+      var at = Math.round(el.scrollLeft / el.clientWidth);
+      if (target !== null && at !== target) {   // an interrupted animation: finish it
+        el.scrollTo({ left: target * el.clientWidth, behavior: reduceMotion ? "auto" : "smooth" });
+        return;
+      }
+      target = null; idx = at; update();
+    };
+    if ("onscrollend" in window) {
+      el.addEventListener("scrollend", settle);
+    } else {
+      var t;
+      el.addEventListener("scroll", function () { clearTimeout(t); t = setTimeout(settle, 150); }, { passive: true });
+    }
+    window.addEventListener("resize", function () { el.scrollLeft = idx * el.clientWidth; });
+    update();
+  });
+  $$("[data-reviews-summary]").forEach(function (el) {
+    if (!reviews.rating || !reviews.url) { el.hidden = true; return; }
+    el.href = reviews.url;
+    el.innerHTML = esc(reviews.rating) + " ★ · " + esc(reviews.count) + ' reseñas en Google <span aria-hidden="true">→</span>';
+  });
+
   /* ---------- Header: solid background after scrolling ---------- */
   var header = $("[data-header]");
   if (header) {
@@ -352,17 +408,46 @@
     if (image.complete) image.classList.add("is-loaded");
     $(".lightbox__caption", lb).textContent = data.caption || "";
     $(".lightbox__counter", lb).textContent = pad(lbIndex + 1) + " / " + pad(n);
+    fitImage();
     // Preload neighbours for instant navigation
     [lbIndex + 1, lbIndex - 1].forEach(function (k) {
       setSource(new Image(), lbImages[(k + n) % n].src);
     });
   }
 
-  // Give a lightbox image the thumbnail set, sized to how big the photo will show on this screen
+  // Size the open photo to the largest box that fits the stage (minus the caption), keeping its
+  // proportions. Done here, not left to the browser, because a srcset image's natural size comes
+  // from "sizes", so it would never grow past that guess (phones in landscape, after rotating…).
+  function fitImage() {
+    if (lb.hidden || !lbImages.length) return;
+    var image = $(".lightbox__stage img", lb);
+    var dims = FOTOS.sizes[lbImages[lbIndex].src];
+    if (!dims) { image.style.width = image.style.height = ""; return; }
+    var stage = $(".lightbox__stage", lb), cs = getComputedStyle(stage);
+    var caption = $(".lightbox__caption", lb);
+    var w = stage.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+    var h = stage.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom) - caption.offsetHeight;
+    var scale = Math.min(w / dims[0], h / dims[1], 1);
+    if (!(scale > 0)) return;
+    image.style.width = Math.floor(dims[0] * scale) + "px";
+    image.style.height = Math.floor(dims[1] * scale) + "px";
+    if (image.srcset) image.sizes = Math.floor(dims[0] * scale) + "px";   // sharp after rotating too
+  }
+  var fitQueued = false;
+  function queueFit() {
+    if (fitQueued) return;
+    fitQueued = true;
+    requestAnimationFrame(function () { fitQueued = false; fitImage(); });
+  }
+  window.addEventListener("resize", queueFit);
+  window.addEventListener("orientationchange", queueFit);
+  if (window.visualViewport) window.visualViewport.addEventListener("resize", queueFit);
+
+  // Give a lightbox image the thumbnail set; "sizes" only picks the file to download
   function setSource(image, src) {
     var dims = FOTOS.sizes[src], set = srcset(src);
     if (dims && set) {
-      var shown = Math.min(window.innerWidth, window.innerHeight * 0.86 * dims[0] / dims[1]);
+      var shown = Math.min(window.innerWidth, window.innerHeight * dims[0] / dims[1]);
       image.sizes = Math.round(shown) + "px";
       image.srcset = set;
     } else {
@@ -371,6 +456,85 @@
     }
     image.src = url(src);
   }
+
+  /* ---------- Contact form: sends to enviar.php without leaving the page ---------- */
+  $$("[data-contact-form]").forEach(function (form) {
+    var status = $("[data-form-status]", form), button = $("[data-submit]", form);
+    var messages = {
+      nombre: "Escribe tu nombre.",
+      email: "Escribe un correo válido.",
+      telefono: "Escribe un teléfono de 10 dígitos.",
+      servicio: "Elige el tipo de servicio.",
+      mensaje: "Cuéntame un poco más sobre tu evento o sesión."
+    };
+    function showStatus(text, isError) {
+      status.textContent = text;
+      status.classList.toggle("is-error", !!isError);
+      status.hidden = false;
+      status.focus({ preventScroll: true });
+      status.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "center" });
+    }
+    function setError(name, text) {
+      var field = form.elements[name], out = $('[data-error-for="' + name + '"]', form);
+      if (!field || !out) return;
+      out.textContent = text || "";
+      field.closest(".field").classList.toggle("has-error", !!text);
+      if (text) { field.setAttribute("aria-invalid", "true"); field.setAttribute("aria-describedby", out.id || (out.id = "err-" + name)); }
+      else field.removeAttribute("aria-invalid");
+    }
+    function check(name) {
+      var f = form.elements[name], v = (f.value || "").trim(), bad = false;
+      if (name === "telefono") { var d = v.replace(/\D/g, ""); bad = d.length < 10 || d.length > 15; }
+      else if (name === "email") bad = !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+      else if (name === "nombre") bad = v.length < 2;
+      else if (name === "mensaje") bad = v.length < 10;
+      else if (name === "servicio") bad = !v;
+      setError(name, bad ? messages[name] : "");
+      return !bad;
+    }
+    // Errors appear after leaving a field, and clear as soon as it's fixed
+    Object.keys(messages).forEach(function (name) {
+      var f = form.elements[name];
+      f.addEventListener("blur", function () { if (f.value) check(name); });
+      f.addEventListener("input", function () { if (f.closest(".field").classList.contains("has-error")) check(name); });
+      f.addEventListener("change", function () { if (f.closest(".field").classList.contains("has-error")) check(name); });
+    });
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var firstBad = null;
+      Object.keys(messages).forEach(function (name) { if (!check(name) && !firstBad) firstBad = form.elements[name]; });
+      if (firstBad) { firstBad.focus(); return; }
+
+      button.disabled = true;
+      var label = button.textContent;
+      button.textContent = "Enviando…";
+      status.hidden = true;
+
+      fetch(form.action, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" } })
+        .then(function (res) { return res.json().catch(function () { return { ok: false }; }); })
+        .then(function (data) {
+          if (data.ok) {
+            form.classList.add("is-sent");
+            showStatus(data.message || "Gracias, recibí tu mensaje y te contactaré pronto.");
+            form.reset();
+          } else {
+            var errs = data.errors || {};
+            Object.keys(errs).forEach(function (name) { setError(name, errs[name]); });
+            showStatus(data.message || "No se pudo enviar el mensaje. Intenta de nuevo o escríbeme por WhatsApp.", true);
+          }
+        })
+        .catch(function () {
+          showStatus("No se pudo enviar el mensaje. Revisa tu conexión o escríbeme por WhatsApp.", true);
+        })
+        .then(function () { button.disabled = false; button.textContent = label; });
+    });
+
+    // Result after a submit without JavaScript (enviar.php redirects back here)
+    var q = location.search;
+    if (/[?&]enviado=1/.test(q)) { form.classList.add("is-sent"); showStatus("Gracias, recibí tu mensaje y te contactaré pronto."); }
+    else if (/[?&]error=1/.test(q)) showStatus("No se pudo enviar el mensaje. Intenta de nuevo o escríbeme por WhatsApp.", true);
+  });
 
   /* ---------- Reveal on scroll ---------- */
   var reveals = $$(".reveal");
